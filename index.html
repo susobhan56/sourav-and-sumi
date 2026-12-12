@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sourav and Sumi</title>
+<meta name="claude:search" content="An interactive, hand-painted memory page that tells three years of Sourav and Sumi as a film in six scenes, in the style of an Indian wedding invitation. Palace doors open onto opening credits, clapperboard title cards, the wedding ceremonies, painted chapters with Vedic verses, a letter, a photo album and a night sky of lanterns. Like a wedding website, an anniversary scrapbook or a scroll-telling story.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Kalam:wght@400;700&family=League+Gothic&family=Marcellus&family=Mukta:wght@400;600&family=Pinyon+Script&family=Rozha+One&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Yatra+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#3a2718;--paper:#f6ecdc;--cream:#f1e2cd;--gold:#b8862b;--gold2:#e3b95a;--mari:#ec8a12;--sindoor:#a3172f;--rose:#b8405e;--night:#16203a;
+ --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 .13 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+ --tear:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='16'%3E%3Cpath d='M0 16V8L9 6 16 9 26 5 34 8 46 3 52 7 63 5 72 8 85 4 92 6 102 3 111 7 123 4 131 6 142 2 149 5 159 3 168 6 180 2 188 5 197 3 207 6 215 4 224 7 232 5 240 8V16Z'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.7 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(32px,4.4vw,52px);margin-block:4px 16px}
+p{margin:0 0 14px;max-width:62ch}
+img{max-width:100%;display:block}
+svg{display:block}
+a{color:inherit}
+.deva{font-family:"Yatra One","Rozha One",serif;font-size:clamp(20px,2.2vw,26px);margin:0;color:var(--sindoor)}
+.kick{font:19px/1.3 Kalam,cursive;margin:0;opacity:.85}
+.band{position:relative;padding:clamp(64px,8vw,124px) max(5vw,16px);background:var(--grain),var(--bg,var(--paper));color:var(--fg,var(--ink));overflow-x:clip}
+section.band::before,footer.band::before{content:"";position:absolute;left:0;right:0;top:-15px;height:16px;background:var(--edge,var(--bg,var(--paper)));-webkit-mask:var(--tear) repeat-x 0 0/240px 16px;mask:var(--tear) repeat-x 0 0/240px 16px;z-index:2}
+.wrap{max-width:1180px;margin:0 auto;position:relative;z-index:1}
+.center{text-align:center}.center p{margin-inline:auto}
+.orn{width:54px;height:54px;margin:0 auto 10px}
+#prog{position:fixed;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--mari),var(--sindoor));transform-origin:0 50%;transform:scaleX(0);z-index:9}
+a:focus-visible,button:focus-visible,.gal:focus-visible{outline:3px solid var(--mari);outline-offset:3px}
+
+/* ---------- hero ---------- */
+.hero{--bg:var(--paper);padding:0;text-align:center;overflow:hidden}
+.htext{position:relative;z-index:2;padding:clamp(46px,7vw,88px) 20px 0}
+.gan{font:400 clamp(16px,1.6vw,19px)/1 "Yatra One",serif;color:var(--sindoor);letter-spacing:.06em;margin:0 auto 14px}
+.hk{font:400 clamp(13px,1.2vw,15px)/1 Marcellus,serif;letter-spacing:.34em;text-transform:uppercase;margin:0 auto 6px;color:#7a5a32}
+.hero h1{font:400 clamp(62px,9vw,128px)/1.05 "Pinyon Script",cursive;color:#5a2412;padding:0 .2em}
+.hero h1 i{font-style:normal;color:var(--gold);font-size:.62em;vertical-align:.12em;padding:0 .12em}
+.dnames{font:400 clamp(20px,2.2vw,26px)/1.2 "Yatra One",serif;color:var(--sindoor);margin:4px auto 12px}
+.hverse{font:400 clamp(18px,1.8vw,21px)/1.5 "Tiro Devanagari Sanskrit",serif;margin:0 auto 2px}
+.hmean{font:italic 15px/1.5 Mukta,sans-serif;opacity:.8;margin:0 auto 18px}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--sindoor);color:#fff7e8;text-decoration:none;font:600 15px/1 Mukta,sans-serif;padding:13px 24px;border-radius:999px;box-shadow:0 8px 20px #a3172f44}
+.cta:hover{background:#7f0f22}
+.hint{font:16px/1.4 Kalam,cursive;color:#7a5a32;margin:14px auto 0}
+.hpic{position:relative;margin-top:clamp(-40px,-3vw,-10px);height:clamp(280px,56vw,760px)}
+.hpic img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;transform:scale(var(--z,1));transform-origin:50% 80%}
+.hpic::before{content:"";position:absolute;inset:0 0 auto 0;height:38%;background:linear-gradient(var(--paper),#f6ecdc00);z-index:1}
+
+/* ---------- chapter chips ---------- */
+.navb{--bg:#efe0c6;text-align:center;padding-block:clamp(44px,5vw,70px)}
+.chips{list-style:none;padding:0;margin:18px auto 14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:980px}
+.chips a{display:flex;flex-direction:column;align-items:center;text-decoration:none;background:#fffaf0;border:1.5px solid #d8b878;border-radius:999px;padding:8px 18px 7px;font:600 14px/1.2 Mukta,sans-serif;transition:background .3s,transform .3s}
+.chips a span{font:400 17px/1.2 "Yatra One",serif;color:var(--sindoor)}
+.chips a:hover{background:#fff1d4;transform:translateY(-3px)}
+.note{font:15px/1.5 Kalam,cursive;opacity:.75;margin:0 auto}
+
+/* ---------- chapters ---------- */
+.ch .cgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.ch.flip .frame{order:2}
+.c1{--bg:var(--paper)}
+.c2{--bg:#ecdcc0}
+.c3{--bg:#f5dcdc}
+.c4{--bg:#283152;--fg:#f4ecdf}.c4 .deva{color:#ffc76a}
+.c5{--bg:#1d4a4c;--fg:#f4ecdf}.c5 .deva{color:#ffd58a}
+.c6{--bg:#f0d6a0}
+.c7{--bg:#701223;--fg:#fbeedd}.c7 .deva{color:#ffc76a}
+.c8{--bg:linear-gradient(#f7cfae,#fbeedd 70%)}
+.frame{position:relative;margin:0;justify-self:center;width:min(100%,460px);container-type:inline-size;border-radius:14px;box-shadow:0 26px 50px #0000004d}
+.frame>img{width:100%;height:auto;border-radius:14px}
+.vtext{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#3a2718}
+.fa .vtext{inset:26% 18% 26% 18%}
+.fa .sk{font-size:3.9cqw}.fa .mean{font-size:3.2cqw}
+.fb .vtext{inset:21% 15% 33% 15%}
+.vtext p{margin:0;max-width:none}
+.sk{font:400 4.3cqw/1.55 "Tiro Devanagari Sanskrit",serif;color:#7a1426}
+.tl8{font:italic 2.9cqw/1.45 "Tiro Devanagari Sanskrit",serif;opacity:.7;margin-top:2.2cqw!important}
+.mean{font:400 3.4cqw/1.45 Mukta,sans-serif;margin-top:2.4cqw!important}
+.src{font:400 2.7cqw/1.3 Marcellus,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:2.4cqw!important}
+.vtext .orn{width:9cqw;height:9cqw;margin:0 0 2cqw}
+@container (max-width:420px){.vtext .sk,.fa .vtext .sk{font-size:4.9cqw}.vtext .mean,.fa .vtext .mean{font-size:4.1cqw}.vtext .src{font-size:3.2cqw}.vtext .tl8{font-size:3.4cqw}}
+.lead{font:italic clamp(19px,1.7vw,22px)/1.5 "Tiro Devanagari Sanskrit",Georgia,serif}
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,30px);margin-top:30px;max-width:600px}
+.ph{margin:0;cursor:zoom-in}
+.ph .awin{transition:transform .5s cubic-bezier(.3,1.4,.5,1),box-shadow .5s}
+.ph .awin img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ph:hover .awin{transform:translateY(-8px) rotate(-1.2deg);box-shadow:0 26px 40px #00000052}
+.ph:nth-child(even):hover .awin{transform:translateY(-8px) rotate(1.2deg)}
+.ph:hover .awin img{transform:scale(1.07)}
+.awin{aspect-ratio:3/4;border-radius:999px 999px 10px 10px;overflow:hidden;border:5px solid #fffaf0;outline:1.5px solid var(--gold2);outline-offset:3px;box-shadow:0 14px 26px #0000003d;background:#f3e7d2}
+.awin img{width:100%;height:100%;object-fit:cover}
+.empty{height:100%;display:grid;place-content:center;justify-items:center;gap:6px;color:#8a7356;font:15px/1 Kalam,cursive}
+.empty svg{width:62px;height:44px}
+.ph figcaption{font:600 19px/1.25 Caveat,cursive;text-align:center;margin-top:10px;padding-inline:4px;text-wrap:balance;opacity:.92}
+.polar{margin:38px auto 0;background:#fffaf0;padding:12px 12px 16px;box-shadow:0 16px 32px #0000004d;width:min(100%,400px);cursor:zoom-in;color:#3a2718;text-align:center}
+.polar img{width:100%;height:auto}
+.polar figcaption{font:600 21px/1.2 Caveat,cursive;margin-top:9px;text-wrap:balance}
+.polar.tl{rotate:-3deg}.polar.tr{rotate:3deg}
+.day .polar{margin:28px 0 0;width:min(100%,520px)}
+#lb{position:fixed;inset:0;z-index:45;background:#1a0f08f0;display:grid;place-items:center;padding:60px 70px 76px}
+#lb[hidden]{display:none}
+#lb figure{margin:0;display:flex;flex-direction:column;align-items:center;min-width:0}
+#lb img{max-width:min(100%,1100px);max-height:calc(100vh - 190px);width:auto;height:auto;border:8px solid #fffaf0;border-radius:4px;box-shadow:0 20px 50px #000a}
+#lb.show img{animation:lbin .6s cubic-bezier(.3,1.3,.5,1)}
+@keyframes lbin{from{opacity:0;transform:scale(.86) rotate(-2deg)}}
+#lb figcaption{font:600 26px/1.2 Caveat,cursive;color:#ffd58a;margin-top:12px;text-align:center}
+#lb button{position:absolute;width:50px;height:50px;border-radius:50%;border:1.5px solid #e3b95a;background:#2a170ecc;color:#ffd58a;font:22px/1 Mukta,sans-serif;cursor:pointer}
+#lbx{top:12px;right:12px}#lbp{left:12px;top:calc(50% - 25px)}#lbn{right:12px;top:calc(50% - 25px)}
+#lbc{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#fbeeddaa;font:14px/1 Mukta,sans-serif;margin:0 auto;max-width:none}
+@media(max-width:600px){#lb{padding:60px 10px 80px}#lbp,#lbn{top:auto;bottom:12px}#lbp{left:calc(50% - 100px)}#lbn{right:calc(50% - 100px)}#lbc{bottom:30px}}
+.bph{display:block;width:86%;aspect-ratio:4/3;margin:12px auto 0;border-radius:10px;overflow:hidden;border:4px solid #fff;outline:1px solid var(--gold2);box-shadow:0 8px 16px #0002}
+.bph img{width:100%;height:100%;object-fit:cover}
+.thread{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#th{stroke-dasharray:1;stroke-dashoffset:var(--o,0)}
+.sun{position:absolute;right:6%;top:3%;width:clamp(170px,24vw,320px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff6d0 0 28%,#ffd36b 48%,#f3920000 70%);pointer-events:none}
+
+/* ---------- knot ---------- */
+.knot{--bg:#f8efe0}
+.kgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.karch{margin:0;justify-self:center;width:min(100%,500px);aspect-ratio:1;border-radius:50% 50% 16px 16px/42% 42% 16px 16px;overflow:hidden;border:8px solid #fffaf0;outline:2px solid var(--gold2);outline-offset:6px;box-shadow:0 26px 50px #0000003a}
+.karch img{width:100%;height:100%;object-fit:cover}
+.verse{margin-top:20px;padding:18px 22px;border-left:3px solid var(--gold2);background:#fffaf0a8;border-radius:0 12px 12px 0}
+.verse b{display:block;font:400 20px/1.6 "Tiro Devanagari Sanskrit",serif;color:#7a1426}
+.verse i{display:block;font:italic 14px/1.5 "Tiro Devanagari Sanskrit",serif;opacity:.7;margin:6px 0}
+.verse small{font:400 12px/1 Marcellus,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+
+/* ---------- invitation ---------- */
+.inv{--bg:#9a3a26;--fg:#fdf3e4}
+.inv .deva{color:#ffd58a}
+.igrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.leafcard{position:relative;margin:0;justify-self:center;width:min(100%,520px);aspect-ratio:2/3;container-type:inline-size;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px #0000006b}
+.leafcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ltext{position:absolute;inset:17% 29% 15% 29%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fffbef;text-shadow:0 1px 3px #0f2c0a99}
+.ltext p{margin:0;max-width:none}
+.ls{font:400 2.5cqw/1.5 Marcellus,serif;letter-spacing:.18em}
+.ln{font:400 13.5cqw/.92 "League Gothic",Impact,sans-serif;letter-spacing:.06em}
+.la{font:400 7cqw/1 "Pinyon Script",cursive;margin:.6cqw 0}
+.ldv{width:70%;height:1px;margin:3.4cqw auto;background:linear-gradient(90deg,#fff0,#fffbefcc,#fff0)}
+.lnum{font:400 11cqw/1 "Yatra One",serif;margin:1cqw 0}
+.lh{font:400 4cqw/1.2 "Rozha One",serif;margin-top:1cqw!important}
+
+/* ---------- table ---------- */
+.prep{--bg:#f3d5d0;text-align:center}
+.table{position:relative;margin:30px auto 0;max-width:1100px;container-type:inline-size;border-radius:12px;overflow:hidden;box-shadow:0 26px 50px #0000002e}
+.table img{width:100%;height:auto}
+.ttext{position:absolute;inset:24% 26% 27% 27%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fbf0d6}
+.ttext p{margin:0;max-width:none}
+.tt1{font:400 5cqw/1.1 Marcellus,serif;letter-spacing:.16em}
+.tt0{font:400 3.4cqw/1.2 "Yatra One",serif;color:#f6c35a;margin-bottom:1.2cqw!important}
+.tt2{font:400 1.7cqw/1.7 Marcellus,serif;letter-spacing:.2em;margin-top:1.6cqw!important;max-width:40ch!important}
+.ptext{max-width:60ch;margin:26px auto 0}
+
+/* ---------- ceremonies: cards that turn over ---------- */
+.cer{--bg:var(--paper)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.6vw,34px);margin-top:36px}
+.card{all:unset;display:block;cursor:pointer;perspective:1400px;text-align:center;border-radius:18px;-webkit-tap-highlight-color:#0000}
+.card:focus-visible{outline:3px solid var(--mari);outline-offset:8px}
+.inner{display:grid;transition:transform 1.1s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+.face{grid-area:1/1;display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.back{transform:rotateY(180deg);background:var(--grain),#fffaf0;border:1.5px solid var(--gold2);border-radius:999px 999px 14px 14px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:26px 18px;box-shadow:0 22px 40px #0000002e}
+.card[aria-pressed=true] .inner{transform:rotateY(180deg)}
+.pic{display:block;aspect-ratio:3/4;border-radius:999px 999px 14px 14px;overflow:hidden;border:6px solid #fffaf0;outline:1.5px solid var(--gold2);outline-offset:5px;box-shadow:0 22px 40px #0000002e}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.card:hover .pic img{transform:scale(1.06)}
+.cap{display:block;margin-top:18px}
+.card b{display:block;font:400 26px/1.1 "Rozha One",serif}
+.card .dv{display:block;font:400 18px/1.4 "Yatra One",serif;color:var(--sindoor)}
+.back .tx{display:block;font-size:15.5px;line-height:1.55;margin:12px auto 14px;max-width:24ch}
+.flipme{display:block;font:15px/1.2 Kalam,cursive;color:#9a6a1a;margin-top:8px}
+.front .flipme::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--sindoor);margin-right:8px;vertical-align:1px;animation:ping2 1.8s ease-out infinite}
+@keyframes ping2{from{box-shadow:0 0 0 0 #a3172f88}to{box-shadow:0 0 0 10px #a3172f00}}
+
+/* ---------- baraat ---------- */
+.baraat{--bg:#f1e2cd;padding-bottom:0}
+.garland{position:absolute;inset:0 0 auto 0;height:26px;background:radial-gradient(circle at 13px 8px,#f39a1c 0 8px,#0000 8.5px) 0 0/26px 26px repeat-x,radial-gradient(circle at 13px 8px,#ffc53a 0 8px,#0000 8.5px) 13px 0/26px 26px repeat-x;z-index:1}
+.proc{position:relative;overflow:hidden;margin:30px calc(-1*max(5vw,16px)) 0;background:#7c1a12}
+.pstrip{width:max(150vw,900px);aspect-ratio:2.4;transform:translateX(var(--px,0))}
+.pstrip img{width:100%;height:100%;object-fit:cover}
+.proc.beat .pstrip img{animation:beat .4s ease-out}
+@keyframes beat{30%{transform:translateY(-10px) scale(1.012)}}
+.dholbar{text-align:center;padding:24px 0 30px;position:relative;z-index:2}
+.frieze{display:block;width:calc(100% + 2*max(5vw,16px));height:46px;margin:0 calc(-1*max(5vw,16px))}
+
+/* ---------- kalamkari scroll ---------- */
+.cloth{--bg:#efe3cc}
+.scroll{position:relative;max-width:1180px;margin:36px auto 0;z-index:1}
+.sheet{clip-path:inset(0 var(--c,0%) 0 var(--c,0%))}
+.sheet img{width:100%;height:auto;border-radius:4px}
+.rod{position:absolute;top:-16px;bottom:-16px;width:20px;border-radius:10px;background:linear-gradient(90deg,#4a220c,#b47b3c 40%,#e8b871 52%,#6a3412);box-shadow:0 8px 14px #0005;z-index:1}
+.rod::before,.rod::after{content:"";position:absolute;left:50%;width:30px;height:14px;translate:-50% 0;border-radius:50%;background:radial-gradient(circle at 40% 35%,#f6d08a,#9a6a1a 70%)}
+.rod::before{top:-8px}.rod::after{bottom:-8px}
+.rod.l{left:var(--c,0%);translate:-50% 0}.rod.r{right:var(--c,0%);translate:50% 0}
+
+/* ---------- the day: Rajasthani card ---------- */
+.day{--bg:#f4e6c8}
+.dgrid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(36px,5vw,80px);align-items:center}
+.pcard{position:relative;margin:0;justify-self:center;width:min(100%,440px);container-type:inline-size;padding:12px;background:#fffaf0;box-shadow:0 0 0 1.5px var(--gold2),0 26px 50px #0000003a;border-radius:6px}
+.pcard img{width:100%;height:auto;border-radius:2px}
+.ptitle{position:absolute;left:12px;right:12px;top:calc(12px + 12cqw);text-align:center;pointer-events:none}
+.ptitle p{margin:0 auto;max-width:none}
+.pt0{font:400 4.6cqw/1 "Yatra One",serif;color:#7a1426;height:12.4cqw;display:grid;place-items:center}
+.pt1{font:400 4.2cqw/1 Marcellus,serif;letter-spacing:.3em;color:#5a2412;margin-top:5cqw!important}
+.pt2{font:400 5.6cqw/1 "Pinyon Script",cursive;color:#7a5a32;margin-top:1.4cqw!important}
+.bub{position:absolute;right:calc(12px + (100% - 24px) * .05);top:calc(12px + (100% - 24px) * .345);max-width:60%;background:#fffaf0;color:#5a2412;font:600 4.6cqw/1.25 Caveat,cursive;padding:2.4cqw 3.6cqw;border-radius:14px;box-shadow:0 8px 18px #0003;opacity:0;scale:.6;transform-origin:85% 0;transition:opacity .3s,scale .4s cubic-bezier(.3,1.6,.5,1);pointer-events:none}
+.bub::after{content:"";position:absolute;right:12%;top:-9px;border:10px solid #0000;border-bottom-color:#fffaf0;border-top:0}
+.bub.show{opacity:1;scale:1}
+
+/* ---------- dawn ---------- */
+.dawn{--bg:linear-gradient(#f6d2a6,#fbeedd);text-align:center}
+.dpic{position:relative;max-width:1180px;margin:34px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 26px 50px #0000003a}
+.dpic img{width:100%;height:auto;filter:brightness(calc(.62 + .38*var(--sun,1))) saturate(calc(.6 + .55*var(--sun,1)))}
+.dpic::after{content:"";position:absolute;left:52%;top:18%;width:60%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#fff3c4 0 6%,#ffd36b88 22%,#ffb54d00 62%);opacity:calc(var(--sun,1) * .9);pointer-events:none;mix-blend-mode:screen}
+
+/* ---------- touch moments ---------- */
+.touch{position:relative;display:inline-flex;align-items:center;gap:14px;border:0;cursor:pointer;font:400 clamp(23px,2.2vw,27px)/1.15 "Pinyon Script","Great Vibes",cursive;padding:11px 46px 13px 13px;border-radius:999px;color:#7d1020;text-align:left;margin-top:22px;
+ background:linear-gradient(105deg,#0000 38%,#fff6d8 50%,#0000 62%) -150% 0/260% 100% no-repeat,radial-gradient(circle,#d9a74a88 0 1.3px,#0000 1.8px) 0 0/30px 20px,radial-gradient(circle,#e8466b55 0 1.1px,#0000 1.6px) 15px 10px/30px 20px,linear-gradient(#fffbf2,#f7e7c9);
+ box-shadow:0 0 0 1.5px #c3923a,0 0 0 4px #fffaf0,0 0 0 5.5px #e3b95a,0 12px 24px #0000004a;
+ animation:tglow 5s linear infinite;transition:transform .3s,opacity .6s,box-shadow .3s;
+ -webkit-tap-highlight-color:#0000;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+@keyframes tglow{0%{background-position:-150% 0,0 0,15px 10px,0 0}35%{background-position:150% 0,10px -7px,22px 3px,0 0}100%{background-position:150% 0,30px -20px,45px -10px,0 0}}
+.touch:hover{transform:translateY(-3px);box-shadow:0 0 0 1.5px #c3923a,0 0 0 4px #fffaf0,0 0 0 5.5px #e3b95a,0 0 22px 4px #ffc76a88,0 16px 28px #0000004a}
+.touch:active{transform:scale(.97)}
+.touch:focus-visible{outline:3px solid var(--mari);outline-offset:8px}
+/* a marigold that turns, with a soft diya glow pulsing round it */
+.touch::before{content:"";flex:none;width:30px;height:30px;border-radius:50%;
+ background:radial-gradient(circle,#b8360c 0 17%,#e86a10 19% 26%,#0000 28%),repeating-conic-gradient(#f39a1c 0 12deg,#ffc53a 12deg 24deg);
+ animation:mspin 7s linear infinite,mglow 2s ease-out infinite}
+@keyframes mspin{to{rotate:360deg}}
+@keyframes mglow{from{box-shadow:0 0 0 1.5px #e3b95a,0 0 0 0 #ffb54d99}to{box-shadow:0 0 0 1.5px #e3b95a,0 0 0 14px #ffb54d00}}
+/* a little gold star that twinkles at the end */
+.touch::after{content:"✦";position:absolute;right:17px;top:50%;margin-top:-.55em;font:17px/1 serif;color:#c3923a;animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{transform:scale(.7) rotate(0);opacity:.55}50%{transform:scale(1.15) rotate(90deg);opacity:1;color:#e8466b}}
+.touch.done{opacity:.72;cursor:default;animation:none}
+.touch.done::before{animation:none}
+.touch.done::after{content:"✓";animation:none;color:#5e8a3a}
+@media(prefers-reduced-motion:reduce){.touch,.touch::before,.touch::after{animation:none}}
+.center .touch,.dholbar .touch{margin-inline:auto}
+.said{font:clamp(18px,1.6vw,21px)/1.45 Kalam,cursive;opacity:0;transition:opacity 1s;margin:14px 0 0;min-height:1.45em}
+.said.show{opacity:1}
+.center .said{margin-inline:auto}
+.hot{position:absolute;width:56px;height:56px;border-radius:50%;border:0;padding:0;background:none;cursor:pointer;translate:-50% -50%;z-index:3;-webkit-tap-highlight-color:#0000}
+.hot::before{content:"";position:absolute;inset:17px;border-radius:50%;background:#fffaf0e6;box-shadow:0 0 0 2px var(--sindoor)}
+.hot::after{content:"";position:absolute;inset:4px;border-radius:50%;box-shadow:0 0 0 2.5px #fffaf0;animation:ring 1.8s ease-out infinite}
+@keyframes ring{from{transform:scale(.45);opacity:1}to{transform:scale(1.25);opacity:0}}
+.hot.used::before{background:#fffaf066;box-shadow:0 0 0 1.5px #a3172f88}
+.hot.used::after{animation-duration:3.6s}
+#burst{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+.bp{position:absolute;width:var(--s);height:calc(var(--s)*.62);margin:-5px 0 0 -6px;border-radius:70% 0 70% 0;background:var(--c);animation:pop var(--t,1.2s) cubic-bezier(.15,.7,.3,1) forwards}
+@keyframes pop{70%{opacity:1}to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+#snd{position:fixed;right:14px;bottom:14px;z-index:35;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gold2);background:#2a170ed9;color:#ffd58a;font:20px/1 Mukta,sans-serif;cursor:pointer;display:none;box-shadow:0 6px 16px #0005}
+.opened #snd{display:block}
+#snd[aria-pressed=true]{color:#8a7356;text-decoration:line-through}
+
+/* thread, rain, lamps, knot, steps, letter seal, lanterns */
+.c1.tied #th{stroke-width:4.5;animation:glowth 2.4s ease-in-out infinite}
+@keyframes glowth{50%{filter:drop-shadow(0 0 7px #ff6a7a)}}
+.dr{transition:opacity 2.2s}
+.c4.calm .dr{opacity:0}
+.bow{position:absolute;left:50%;top:4%;width:min(130vw,1400px);aspect-ratio:2;translate:-50% 0;background:radial-gradient(circle at 50% 100%,#0000 61%,#ff6b6b40 62%,#ffb84a40 64.5%,#fff36a40 67%,#6fe08a40 69.5%,#5fb6ff40 72%,#a07bff40 74.5%,#0000 75.5%);opacity:0;transition:opacity 3s .8s;pointer-events:none;z-index:0}
+.c4.calm .bow{opacity:1}
+.lamps{display:flex;gap:clamp(8px,2vw,22px);margin-top:24px;flex-wrap:wrap}
+.diya{--fx:91%;--fy:21%;position:relative;width:clamp(96px,11vw,124px);aspect-ratio:1;border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:#0000}
+.diya img{width:100%;height:100%;filter:brightness(.8) drop-shadow(0 8px 10px #0007);transition:filter 1s}
+.diya::before{content:"";position:absolute;left:var(--fx);top:var(--fy);width:170%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#ffd36baa,#ff9d2e33 32%,#0000 62%);opacity:0;transition:opacity 1.2s;pointer-events:none}
+.diya:not(.lit)::after{content:"";position:absolute;left:var(--fx);top:var(--fy);width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;box-shadow:0 0 0 2.5px #ffd58a;animation:ring 1.8s ease-out infinite}
+.flame{position:absolute;left:var(--fx);top:var(--fy);width:15%;height:27%;translate:-50% -92%;border-radius:50% 50% 50% 50%/64% 64% 36% 36%;background:radial-gradient(circle at 50% 74%,#fffbe0 0 18%,#ffd84a 42%,#ff8a1a 72%,#ff5a0000 100%);transform-origin:50% 100%;scale:0;transition:scale .6s cubic-bezier(.3,1.7,.5,1);pointer-events:none}
+.diya.lit .flame{scale:1;animation:flick .16s ease-in-out infinite alternate}
+.diya.lit::before{opacity:1}
+.diya.lit img{filter:brightness(1.05) drop-shadow(0 0 14px #ffb54d)}
+@keyframes flick{to{transform:scaleY(1.09) scaleX(.93) rotate(2.5deg)}}
+.c7.glow .fx .sp{animation-duration:4s}
+.tie{width:min(100%,430px);height:auto;margin:18px 0 0;overflow:visible}
+.rib,.kn{fill:none;stroke-linecap:round;stroke-dasharray:1}
+.rib{stroke-width:10;stroke-dashoffset:.55;transition:stroke-dashoffset 1.5s cubic-bezier(.5,0,.2,1)}
+.r1{stroke:#b3162f}.r2b{stroke:#c9a86a;stroke-width:13}.r2{stroke:#f6ead0}
+.kn{stroke:#d9a93a;stroke-width:6;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s 1.3s}
+.knot.tied .rib,.knot.tied .kn{stroke-dashoffset:0}
+button.med{border:0;padding:0;cursor:pointer;transition:background .8s,color .8s,box-shadow .8s;-webkit-tap-highlight-color:#0000}
+button.med:not(.lit){animation:breath 2.6s ease-in-out infinite}
+@keyframes breath{50%{box-shadow:0 0 0 3px #fffaf0,0 0 0 4.5px var(--gold2),0 0 0 12px #e3b95a55,0 10px 22px #0000002e}}
+button.med.lit{background:radial-gradient(circle,#fff3c4 0 30%,#ffb347 52%,#0000 53%),repeating-conic-gradient(#ff8a1a 0 6deg,#ffc46a 6deg 12deg);color:#7a1426;box-shadow:0 0 0 3px #fffaf0,0 0 0 4.5px #ff8a1a,0 0 28px 6px #ffb54d99}
+.stepc{font:600 15px/1.3 Mukta,sans-serif;letter-spacing:.06em;color:var(--sindoor);margin:18px auto 0!important}
+.seal{position:relative;display:block;margin:-34px auto 14px;z-index:3;width:84px;height:84px;border:0;border-radius:50%;cursor:pointer;background:radial-gradient(circle at 38% 32%,#d8404f,#8c0f22 62%,#5e0716);box-shadow:0 6px 14px #0006,inset 0 0 0 7px #a3172f,inset 0 0 0 9px #74101f;color:#ffd9b8;font:400 30px/1 "Yatra One",serif;transition:scale .5s,opacity .6s,rotate .6s;-webkit-tap-highlight-color:#0000}
+.seal::after{content:"";position:absolute;inset:-6px;border-radius:50%;box-shadow:0 0 0 2.5px #ffd58a;animation:ring 1.8s ease-out infinite}
+html:not(.js) .seal{display:none}
+.seal.broke{scale:1.5;rotate:40deg;opacity:0;pointer-events:none}
+.lbody{transition:max-height 1.8s cubic-bezier(.3,.7,.2,1)}
+html.js .lbody.folded{max-height:190px;overflow:hidden;-webkit-mask:linear-gradient(#000 45%,#0000);mask:linear-gradient(#000 45%,#0000)}
+
+.foot{cursor:crosshair}
+.foot .touch,.foot a{cursor:pointer}
+.lt2{position:absolute;bottom:-60px;width:26px;height:36px;border-radius:45% 45% 30% 30%;background:linear-gradient(#fff0b8,#f39200);box-shadow:0 0 22px 4px #ffb54d99;animation:fly 11s ease-in forwards;z-index:1;pointer-events:none}
+.lt2 span{position:absolute;left:50%;top:-30px;translate:-50% 0;white-space:nowrap;font:600 17px/1 Caveat,cursive;color:#ffe2a6;text-shadow:0 1px 4px #0009;animation:wish 11s ease forwards}
+@keyframes fly{0%{transform:translate(0,0) scale(.8)}100%{transform:translate(var(--dx),calc(-1*var(--h))) scale(.35);opacity:0}}
+@keyframes wish{0%,6%{opacity:0}14%,55%{opacity:1}75%,100%{opacity:0}}
+
+/* ---------- opening gate ---------- */
+html.gated{overflow:hidden}
+#gate{position:fixed;inset:0;z-index:40;perspective:1800px;background:#2a170e;cursor:pointer;-webkit-tap-highlight-color:#0000}
+#gate[hidden]{display:none}
+.half{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;transition:transform 2s cubic-bezier(.65,.05,.25,1),filter 2s}
+.half.l{left:0;transform-origin:0 50%}.half.r{right:0;transform-origin:100% 50%}
+.half img{position:absolute;top:0;height:100%;width:200%;max-width:none;object-fit:cover;object-position:50% 62%}
+.half.l img{left:0}.half.r img{right:0}
+#gate.ring .half img{animation:shake .5s}
+@keyframes shake{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+#gate.open{pointer-events:none;background:#0000;transition:background 1.4s .4s}
+#gate.open .l{transform:rotateY(98deg);filter:brightness(.55)}
+#gate.open .r{transform:rotateY(-98deg);filter:brightness(.55)}
+.gtext{position:absolute;left:50%;bottom:max(3vh,14px);translate:-50% 0;width:min(92vw,480px);text-align:center;color:#fbeedd;background:#2a170edb;border:1px solid #e3b95a88;border-radius:22px;padding:16px 18px 20px;box-shadow:0 20px 40px #0009;transition:opacity .6s,translate .9s;cursor:default}
+#gate.open .gtext{opacity:0;translate:-50% 50px}
+.gtext p{margin:0 auto;max-width:none}
+.gtext .gan{color:#ffc76a;margin-bottom:4px}
+.gname{font:400 clamp(42px,7vw,60px)/1.1 "Pinyon Script",cursive;color:#ffd58a}
+.gline{font:16px/1.45 Mukta,sans-serif;opacity:.92;margin:4px auto 4px!important}
+.gbtns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.gbtns .touch{margin-top:12px}
+
+/* ---------- seven steps ---------- */
+.vach{--bg:#fbf3e6}
+.steps{list-style:none;padding:0;margin:44px auto 0;max-width:900px;position:relative}
+.spine{position:absolute;left:50%;top:0;bottom:0;width:3px;translate:-50% 0}
+.spine i{position:absolute;inset:0;background:linear-gradient(var(--gold2),var(--sindoor));transform-origin:50% 0;transform:scaleY(var(--s,1))}
+.spine::before{content:"";position:absolute;inset:0;background:#e3b95a33}
+.steps li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 84px minmax(0,1fr);align-items:center;gap:22px;margin-bottom:26px}
+.med{grid-column:2;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#fffaf0 0 52%,#0000 53%),repeating-conic-gradient(var(--gold2) 0 6deg,#f4d48a 6deg 12deg);box-shadow:0 0 0 3px #fffaf0,0 0 0 4.5px var(--gold2),0 10px 22px #0000002e;font:400 34px/1 "Yatra One",serif;color:var(--sindoor);z-index:1}
+.steps li>div{grid-column:3;background:#fffaf0;border:1px solid #ecd6a8;border-radius:14px;padding:16px 20px;box-shadow:0 10px 24px #3a27180f}
+.steps li:nth-child(odd)>div{grid-column:1;grid-row:1;text-align:right}
+.steps strong{display:block;font:400 21px/1.4 "Tiro Devanagari Sanskrit",serif;color:#7a1426}
+.steps em{display:block;font:400 12px/1.4 Marcellus,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:2px 0 6px}
+.steps li>div>span{display:block}
+
+/* ---------- letter ---------- */
+.post{--bg:radial-gradient(circle at 20% 10%,#5a3a26,#2a170e 70%);--edge:#3b2417;--fg:#f6eadb}
+.post .deva{color:#ffc76a}
+.desk{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.6fr);gap:clamp(30px,4vw,60px);align-items:center;margin-top:30px}
+.lw{position:relative;padding:44px 0 30px}
+.env{position:absolute;left:-4%;top:0;width:62%;aspect-ratio:1.45;background:var(--grain),#7d1424;border-radius:6px;rotate:-9deg;box-shadow:0 16px 30px #0006}
+.env::before{content:"";position:absolute;inset:0 0 auto 0;height:62%;background:#94202f;clip-path:polygon(0 0,100% 0,50% 100%)}
+.letter{position:relative;z-index:1;background:var(--grain),#fffdf7;color:#2b2a3a;font:500 clamp(20px,2vw,24px)/1.55 Caveat,cursive;padding:clamp(56px,6vw,74px) clamp(28px,5vw,60px) clamp(84px,9vw,104px);margin:40px 0 0 7%;rotate:1.5deg;box-shadow:0 20px 40px #0006;max-width:640px}
+.letter p{margin:0 0 12px}
+.perf{-webkit-mask:radial-gradient(4px at 4px 4px,#0000 97%,#000) -4px -4px/8px 8px,linear-gradient(#000 0 0) content-box;mask:radial-gradient(4px at 4px 4px,#0000 97%,#000) -4px -4px/8px 8px,linear-gradient(#000 0 0) content-box;padding:6px}
+.stp{position:absolute;z-index:2;background:#fdf8ee;box-shadow:0 4px 10px #0004}
+.stp>img{width:100%;height:100%;object-fit:cover}
+.s1{left:-30px;top:-40px;width:86px;height:108px;rotate:-6deg}
+.s1>img{object-position:50% 40%}
+.s2{right:-26px;top:-46px;width:150px;height:108px;rotate:4deg}
+.s2>img{object-position:50% 60%}
+.pmark{position:absolute;right:130px;top:14px;width:150px;rotate:-8deg}
+.sticker{position:absolute;left:-18px;bottom:20px;background:#7d1424;color:#fff4e0;font:600 22px/1 Caveat,cursive;padding:14px 26px;border-radius:50%;rotate:-10deg;box-shadow:0 6px 14px #0005;border:2px solid #f3d38a}
+.coin{position:absolute;right:36px;bottom:22px;width:62px;height:62px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2b8,#d9b25a 45%,#9a7420);border:2px solid #8a6a1a;display:grid;place-items:center;font:400 28px/1 "Yatra One",serif;color:#6b4a10}
+.bcard{margin:0;background:#fffaf0;padding:12px 12px 16px;rotate:5deg;box-shadow:0 18px 34px #0007;max-width:300px;width:100%;justify-self:center;color:var(--ink);text-align:center}
+.bcard img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.bcard figcaption{font:600 22px/1.2 Caveat,cursive;margin-top:10px}
+
+/* ---------- album ---------- */
+.galb{--bg:#6b1424;--fg:#fbeedd}
+.ghead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.nav{display:flex;gap:10px}
+.nav button{width:46px;height:46px;border-radius:50%;border:1.5px solid #f3d38a;background:#0000;color:#f3d38a;font-size:20px;cursor:pointer}
+.nav button:hover{background:#f3d38a22}
+.gal{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 4px 18px;margin-top:8px;scrollbar-color:var(--mari) #0000}
+.gal .ph{flex:0 0 clamp(250px,30vw,340px);scroll-snap-align:start}
+
+/* ---------- footer ---------- */
+.foot{--bg:var(--night);--fg:#fbeedd;padding:0;text-align:center;overflow:hidden}
+.fpic{position:absolute;inset:0}
+.fpic img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.fpic::after{content:"";position:absolute;inset:0;background:linear-gradient(#16203aee,#16203a99 45%,#16203a55 75%,#16203acc)}
+.foot .wrap{padding:clamp(80px,10vw,150px) max(5vw,16px) clamp(220px,26vw,360px)}
+.foot .deva{color:#ffc76a}
+.foot p{margin-inline:auto}
+.foot .verse{background:#16203a88;border-left:0;border-radius:14px;max-width:720px;margin:20px auto 26px;color:#fbeedd}
+.foot .verse b{color:#ffd58a}
+.sign{font:400 clamp(28px,3vw,38px)/1.2 "Pinyon Script",cursive;color:#ffd58a;margin-top:18px!important}
+
+/* ---------- film scenes ---------- */
+.scene{--bg:radial-gradient(ellipse 85% 60% at 50% 0,#4d321f,#1b120d 72%);--fg:#f3e6d3;text-align:center;padding-inline:max(7vw,46px)}
+.scene .wrap{max-width:760px}
+.scene .deva{color:#ffc76a;margin-top:14px}
+.snum{font:400 clamp(22px,2.4vw,28px)/1 "League Gothic",Impact,sans-serif;color:#e3b95a;margin:6px auto 10px!important}
+.scene h2{color:#fff6e6}
+@keyframes flick{0%,100%{opacity:1}46%{opacity:.78}47%{opacity:1}71%{opacity:.88}72%{opacity:1}}
+.sbody p{margin-inline:auto}
+.sbody p:not(.punch):not(.sq){font-size:clamp(17px,1.5vw,19px)}
+.punch{font:400 clamp(26px,3.2vw,38px)/1.2 "Rozha One",Georgia,serif;color:#ffd58a;max-width:22ch!important;margin:24px auto!important}
+.marquee{display:block;width:fit-content;max-width:min(100%,640px)!important;font-size:clamp(30px,4.4vw,50px)!important;border:9px dotted #ffd36b;border-radius:14px;padding:16px 24px;background:#2b1a10;box-shadow:0 0 26px #ff9d2e55,inset 0 0 22px #ff9d2e33}
+html.js .marquee.in{animation:bulbs 1s steps(2) infinite}
+@keyframes bulbs{50%{border-color:#ff9d2e}}
+.sq{font:clamp(26px,3vw,36px)/1.4 "Tiro Devanagari Sanskrit",serif;color:#ffd58a;margin:22px auto 2px!important}
+.sqm{font:19px/1.4 Kalam,cursive;opacity:.85}
+.clap{display:block;margin:0 auto;width:min(240px,72vw);border:0;padding:0;background:none;cursor:pointer;position:relative;color:inherit}
+.clap .arm,.clap .stick{display:block;height:30px;border-radius:4px;background:repeating-linear-gradient(115deg,#1d1d1d 0 20px,#f4efe6 20px 40px);box-shadow:inset 0 0 0 2px #1d1d1d}
+.clap .arm{transform-origin:8px 100%}
+.clap .stick{margin-top:2px;border-radius:4px 4px 0 0}
+.clap .slate{display:grid;gap:6px;background:#262320;color:#f4efe6;border-radius:0 0 10px 10px;padding:12px 16px 14px;font:400 19px/1.1 "League Gothic",Impact,sans-serif;text-align:left;box-shadow:0 16px 34px #0009}
+.clap .slate b{font-weight:400;font-size:34px;letter-spacing:.02em}
+.clap .slate>span{display:flex;justify-content:space-between;gap:10px;border-top:1.5px solid #f4efe644;padding-top:6px}
+.clap i{font-style:normal}.clap em{font-style:normal;color:#ffd58a}
+.clap::after{content:"";position:absolute;right:-8px;top:-8px;width:22px;height:22px;border-radius:50%;box-shadow:0 0 0 2.5px #ffd58a;animation:ring 1.8s ease-out infinite}
+html.js .clap .arm{rotate:-26deg;transition:rotate .45s cubic-bezier(.5,0,.6,1.6) .9s}
+html.js .clap.in .arm{rotate:0deg}
+html.js .clap.snap .arm{animation:snap .42s cubic-bezier(.6,0,.5,1.4)}
+@keyframes snap{0%{rotate:-30deg}100%{rotate:0deg}}
+.clap:focus-visible{outline:3px solid #ffd58a;outline-offset:6px;border-radius:10px}
+.scene .said{color:#ffd58a}
+.roll{display:grid;gap:12px;margin:30px auto 26px;max-width:600px}
+.roll div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px;align-items:baseline}
+.roll dt{text-align:right;font:400 clamp(20px,2vw,24px)/1.2 "League Gothic",Impact,sans-serif;color:#e3b95a}
+.roll dd{margin:0;text-align:left;font:400 clamp(20px,2.2vw,26px)/1.25 "Rozha One",Georgia,serif;color:#fff6e6}
+.intv{font:600 clamp(25px,2.6vw,31px)/1.3 Caveat,cursive;color:#ffd58a}
+.credits .touch{margin-top:8px}
+#leader{position:fixed;inset:0;z-index:46;display:none;place-items:center;background:#1b120df4}
+#leader.on{display:grid}
+#leader span{position:relative;width:min(64vw,320px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 5px #f3e6d3,inset 0 0 0 24px #1b120d,inset 0 0 0 28px #f3e6d388;background:linear-gradient(#f3e6d355,#f3e6d355) 50% 0/2px 100% no-repeat,linear-gradient(#f3e6d355,#f3e6d355) 0 50%/100% 2px no-repeat}
+#leader i{position:absolute;left:calc(50% - 2px);bottom:50%;width:4px;height:46%;background:#f3e6d3cc;transform-origin:50% 100%;animation:sweep .8s linear infinite}
+@keyframes sweep{to{rotate:360deg}}
+#leader b{font:400 clamp(130px,22vw,210px)/1 "League Gothic",Impact,sans-serif;color:#f3e6d3}
+.letter .lq{font:600 26px/1.3 Caveat,cursive;color:var(--sindoor)}
+.letter .toast i{font:19px/1.4 Kalam,cursive}
+.endcard{margin:44px auto 6px}
+.theend{display:block;width:fit-content;position:relative;font:400 clamp(66px,10vw,124px)/1 "League Gothic",Impact,sans-serif;color:#fff6e6;margin:0 auto 18px!important}
+.theend::after{content:"";position:absolute;left:-5%;right:-5%;top:50%;height:9px;border-radius:5px;background:#e8466b;transform:scaleX(0) rotate(-5deg);transform-origin:0 50%;transition:transform .7s cubic-bezier(.6,0,.2,1)}
+.endcard.done .theend::after{transform:scaleX(1) rotate(-5deg)}
+.nope{display:flex;gap:14px;justify-content:center;align-items:center;font:400 clamp(34px,4.6vw,56px)/1.15 "Rozha One",Georgia,serif;color:#ffd58a;margin:20px auto 0!important}
+.nope svg{width:.9em;height:.9em;flex:none}
+html.js .nope{transition:opacity .6s .5s,transform .9s cubic-bezier(.3,1.6,.5,1) .5s}
+html.js .endcard:not(.done) .nope{opacity:0;transform:scale(.6)}
+html.js .endcard.done .nope svg{animation:beat 1.2s ease-in-out 1.4s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.28)}30%{transform:scale(1)}45%{transform:scale(1.16)}}
+@media(max-width:600px){.scene{padding-inline:38px}.roll div{grid-template-columns:1fr;gap:0}.roll dt,.roll dd{text-align:center}}
+
+/* ---------- reflections and statement bands ---------- */
+.ph figcaption,.polar figcaption{font:600 18px/1.3 Caveat,cursive;text-align:center;text-wrap:pretty}
+.ph figcaption{margin-top:12px;padding-inline:4px;opacity:1}
+:is(.ph,.polar) figcaption b{display:block;font:700 15px/1.3 Kalam,cursive;opacity:.7;margin-bottom:3px}
+:is(.ph,.polar) figcaption span{display:block}
+.gal{align-items:start}
+.back .tx{font:600 16px/1.3 Caveat,cursive;max-width:26ch;margin:10px auto 12px}
+.back .tx i{display:block;font:700 14px/1.3 Kalam,cursive;opacity:.7;margin-bottom:2px}
+.onus{margin:18px 0 6px;max-width:760px}
+.onus p:last-child{font:600 clamp(21px,2vw,25px)/1.4 Caveat,cursive;max-width:none;margin:4px 0 0}
+.thought{text-align:center;padding-block:clamp(80px,11vw,160px)}
+.thought.t1{--bg:#a3172f;--fg:#fff3e2}
+.thought.t2{--bg:#e3b95a;--fg:#3a1a0e}
+.thought.t3{--bg:#1d2a4d;--fg:#fbeedd}
+.thought .kick{font-size:21px}
+.big{font:400 clamp(34px,5.4vw,68px)/1.12 "Rozha One",Georgia,serif;max-width:22ch!important;margin:14px auto 0!important;text-wrap:balance}
+.big .we{color:#ffd58a}
+.t2 .big .we{color:#a3172f}
+html.js .big .w{display:inline-block;opacity:0;transform:translateY(.45em) rotate(3deg);transition:opacity .6s ease calc(var(--i)*70ms),transform .9s cubic-bezier(.2,.9,.3,1.2) calc(var(--i)*70ms)}
+html.js .big.in .w{opacity:1;transform:none}
+
+/* ---------- scene backgrounds: painting, toran, arched invitation ---------- */
+.scene{--bg:#f3e3c8;--edge:#f3e3c8;--fg:var(--ink);padding:clamp(84px,9vw,130px) max(5vw,16px) clamp(90px,10vw,140px)}
+.sbg{position:absolute;inset:0;overflow:hidden}
+.sbg img{width:100%;height:100%;object-fit:cover}
+.sbg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 50% 50%,#f6ecdc66,#f6ecdc22 70%),linear-gradient(#f6ecdc99,#f6ecdc33 30%,#f6ecdc33 70%,#f6ecdcaa)}
+html.js .sbg.rv{opacity:1}
+html.js .sbg.rv img{transform:scale(1.14);transition:transform 10s cubic-bezier(.2,.6,.3,1)}
+html.js .sbg.rv.in img{transform:none}
+.scene .garland{height:40px;z-index:2;background:radial-gradient(circle at 13px 8px,#f39a1c 0 8px,#0000 8.5px) 0 0/26px 26px repeat-x,radial-gradient(circle at 13px 8px,#ffc53a 0 8px,#0000 8.5px) 13px 0/26px 26px repeat-x,radial-gradient(ellipse 7px 13px at 26px 26px,#3f7d2c 0 96%,#0000) 0 0/52px 40px repeat-x,radial-gradient(ellipse 7px 13px at 26px 26px,#5e9a3a 0 96%,#0000) 26px 0/52px 40px repeat-x}
+.scene .wrap{max-width:800px;background:var(--grain),#fffaf0f2;border-radius:min(46vw,400px) min(46vw,400px) 22px 22px/clamp(150px,26vw,300px) clamp(150px,26vw,300px) 22px 22px;padding:clamp(72px,9vw,120px) clamp(22px,5.5vw,70px) clamp(84px,9vw,110px);box-shadow:0 30px 60px #3a1a0e40,inset 0 0 0 2px #d8a94a,inset 0 0 0 9px #fffaf0,inset 0 0 0 10.5px #e3b95a}
+.scene .deva{color:var(--sindoor)}
+.snum{color:#a8741a}
+.scene h2{color:#4a1a14}
+.sbody p:not(.punch):not(.sq){color:#3a2718}
+.punch{color:var(--sindoor)}
+.marquee{color:#ffd58a;background:#5a1420}
+.sq{color:var(--sindoor)}
+.scene .said{color:var(--sindoor)}
+.clap::after{box-shadow:0 0 0 2.5px var(--sindoor)}
+.roll dt{color:#a8741a}
+.roll dd{color:#4a1a14}
+.intv{color:var(--sindoor)}
+.kc{position:absolute;bottom:22px;width:clamp(46px,6vw,64px);height:clamp(46px,6vw,64px);opacity:.85}
+.kc.l{left:22px}.kc.r{right:22px}
+.lot{position:absolute;left:50%;bottom:-30px;width:110px;height:78px;translate:-50% 0;filter:drop-shadow(0 6px 8px #3a1a0e33)}
+html.js .kc{animation:spin 40s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.eleph{position:absolute;bottom:clamp(70px,8vw,96px);width:clamp(120px,15vw,180px);height:auto;pointer-events:none;filter:drop-shadow(0 12px 14px #3a1a0e44)}
+.eleph.l{left:clamp(-150px,-11vw,-60px);transform:scaleX(-1)}
+.eleph.r{right:clamp(-150px,-11vw,-60px)}
+html.js .eleph{animation:sway 5s ease-in-out infinite}
+@keyframes sway{50%{translate:0 -6px}}
+@media(max-width:1000px){.eleph{display:none}}
+@media(max-width:600px){.scene .wrap{border-radius:46vw 46vw 18px 18px/34vw 34vw 18px 18px;padding-inline:20px}.kc{bottom:14px;width:38px;height:38px}.kc.l{left:12px}.kc.r{right:12px}}
+
+/* ---------- motion ---------- */
+.fx{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.pt{position:absolute;top:-30px;left:var(--l);width:var(--s);height:calc(var(--s)*.62);border-radius:70% 0 70% 0;background:var(--c);animation:fallp var(--t) linear var(--dl) infinite}
+.pt.up{top:auto;bottom:-30px;animation-name:risep}
+@keyframes fallp{to{transform:translate(50px,var(--h)) rotate(600deg)}}
+@keyframes risep{to{transform:translate(-30px,calc(-1*var(--h))) rotate(-400deg)}}
+.dr{position:absolute;top:-40px;left:var(--l);width:1.5px;height:32px;background:linear-gradient(#0000,#cfdcf7b8);rotate:14deg;animation:rainf var(--t) linear var(--dl) infinite}
+@keyframes rainf{to{transform:translate(-70px,var(--h))}}
+.sp{position:absolute;bottom:-10px;left:var(--l);width:var(--s);height:var(--s);border-radius:50%;background:#ffc46a;box-shadow:0 0 8px #ff9d2e;animation:spark var(--t) ease-out var(--dl) infinite}
+@keyframes spark{0%{transform:translate(0,0);opacity:0}12%{opacity:1}100%{transform:translate(24px,calc(-.7*var(--h)));opacity:0}}
+.lt{position:absolute;bottom:-40px;left:var(--l);width:calc(var(--s)*1.1);height:calc(var(--s)*1.5);border-radius:45% 45% 30% 30%;background:linear-gradient(#ffe7a6,#f39200);box-shadow:0 0 16px #ffb54d99;animation:lant var(--t) ease-in var(--dl) infinite}
+@keyframes lant{0%{transform:translate(0,0);opacity:0}10%{opacity:.95}100%{transform:translate(30px,calc(-1*var(--h)));opacity:0}}
+
+html.js .rv{opacity:0;transition:opacity .9s ease var(--d,0s),transform 1.2s cubic-bezier(.2,.75,.25,1) var(--d,0s),clip-path 1.6s cubic-bezier(.6,0,.2,1) var(--d,0s)}
+/* photo entrances: each photo gets one of these */
+html.js .rv.p-swing{transform:rotate(-24deg);transform-origin:50% -30px;transition:opacity .6s ease var(--d,0s),transform 1.8s cubic-bezier(.25,1.6,.45,1) var(--d,0s)}
+html.js .rv.p-flip{transform:perspective(900px) rotateY(-95deg);transform-origin:0 50%}
+html.js .rv.p-drop{transform:translateY(-140px) rotate(9deg);transition:opacity .5s ease var(--d,0s),transform 1.3s cubic-bezier(.3,1.45,.5,1) var(--d,0s)}
+html.js .rv.p-spin{transform:rotate(-190deg) scale(.35)}
+html.js .rv.p-tilt{transform:perspective(900px) rotateX(70deg) translateY(60px);transform-origin:50% 100%}
+html.js .rv.p-slide{transform:translateX(-120px) rotate(-8deg)}
+html.js .rv.p-blur{transform:scale(1.3);filter:blur(14px);transition:opacity 1s ease var(--d,0s),transform 1.6s cubic-bezier(.2,.75,.25,1) var(--d,0s),filter 1.6s ease var(--d,0s)}
+html.js .rv.p-blur.in{filter:none}
+html.js .rv.p-curtain,html.js .rv.p-develop,html.js .rv.p-iris{opacity:1}
+html.js .rv.p-curtain :is(.awin,img){clip-path:inset(0 0 100% 0);transition:clip-path 1.6s cubic-bezier(.6,0,.2,1) var(--d,0s)}
+html.js .rv.p-curtain.in :is(.awin,img){clip-path:inset(0)}
+html.js .rv.p-iris :is(.awin,img){clip-path:circle(0% at 50% 45%);transition:clip-path 1.6s cubic-bezier(.6,0,.2,1) var(--d,0s)}
+html.js .rv.p-iris.in :is(.awin,img){clip-path:circle(80% at 50% 45%)}
+html.js .rv.p-develop img{filter:sepia(1) brightness(1.6) contrast(.6) blur(6px);transition:filter 2.8s ease var(--d,0s)}
+html.js .rv.p-develop.in img{filter:none}
+html.js .rv.up{transform:translateY(46px)}
+html.js .rv.left{transform:translateX(-80px)}
+html.js .rv.right{transform:translateX(80px)}
+html.js .rv.zoom{transform:scale(.86)}
+html.js .rv.tilt{transform:rotate(-7deg) translateY(50px)}
+html.js .rv.unfold{transform:perspective(900px) rotateX(-55deg) translateY(30px);transform-origin:50% 0}
+html.js .rv.stamp{transform:scale(1.8) rotate(-14deg)}
+html.js .rv.spin{transform:rotate(-200deg) scale(.4)}
+html.js .rv.arch{opacity:1;clip-path:inset(100% 0 0 0 round 999px 999px 14px 14px)}
+html.js .rv.iris{opacity:1;clip-path:circle(0% at 50% 50%)}
+html.js .rv.txt{opacity:.3}
+html.js .rv.in{opacity:1;transform:none}
+html.js .rv.arch.in{clip-path:inset(0 0 0 0 round 999px 999px 14px 14px)}
+html.js .rv.iris.in{clip-path:circle(75% at 50% 50%)}
+html.js.opened .hero h1{animation:write 2.4s ease .3s both}
+@keyframes write{from{clip-path:inset(-30% 100% -30% -5%)}to{clip-path:inset(-30% -5% -30% -5%)}}
+html.js.opened .hero .dnames{animation:fadeup 1.2s ease 1.3s both}
+html.js.opened .hverse,html.js.opened .hmean,html.js.opened .hint{animation:fadeup 1.2s ease 1.7s both}
+html.js.opened .hero .cta{animation:fadeup 1.2s ease 2.1s both}
+html.js.opened .hpic img{animation:bloom 3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadeup{from{opacity:0;transform:translateY(18px)}}
+@keyframes bloom{from{opacity:0;transform:scale(1.12)}}
+@media print{html.js .rv{opacity:1!important;transform:none!important;clip-path:none!important}.fx,#gate,#snd,.touch,.hot,.seal{display:none!important}html.js .lbody.folded{max-height:none;mask:none;-webkit-mask:none}}
+
+@media(max-width:860px){
+ .ch .cgrid,.kgrid,.igrid,.desk{grid-template-columns:minmax(0,1fr)}
+ .ch.flip .frame{order:0}
+ .cards,.dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dgrid{grid-template-columns:minmax(0,1fr)}
+ .spine{left:42px}
+ .steps li{grid-template-columns:84px minmax(0,1fr);gap:16px}
+ .med{grid-column:1}
+ .steps li>div,.steps li:nth-child(odd)>div{grid-column:2;grid-row:1;text-align:left}
+ .s2{right:-8px;width:120px;height:86px;top:-56px}.s1{left:-12px;top:-50px;width:64px;height:80px}
+ .pmark{right:80px;width:110px;top:6px}
+ .letter{margin-left:0}
+ .tt2{display:none}
+}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr);max-width:340px;margin-inline:auto}}
+@media(max-width:560px){.photos{grid-template-columns:minmax(0,1fr);max-width:330px;margin-inline:auto}}
+@media(max-width:520px){.ttext{inset:20% 24% 24% 25%}.tt1{font-size:6cqw}.tt0{font-size:4.6cqw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window)document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<div id="gate" hidden role="dialog" aria-modal="true" aria-label="Opening doors">
+ <div class="half l" aria-hidden="true"><img src="art/doors.jpg" width="2400" height="1350" alt=""></div>
+ <div class="half r" aria-hidden="true"><img src="art/doors.jpg" width="2400" height="1350" alt=""></div>
+ <div class="gtext">
+  <p class="gan">॥ शुभ विवाह ॥</p>
+  <p class="gname">Sourav &amp; Sumi</p>
+  <p class="gline">Romance, comedy, drama, occasional thriller. Three years and counting, and the film is waiting behind these doors.</p>
+  <div class="gbtns">
+   <button class="touch" id="ring" type="button">Ring the temple bell</button>
+   <button class="touch" id="enter" type="button">Open the doors</button>
+  </div>
+ </div>
+</div>
+<div id="burst" aria-hidden="true"></div>
+<div id="leader" aria-hidden="true"><span><i></i><b id="leadn">3</b></span></div>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+ <figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+ <button id="lbx" type="button" aria-label="Close the photo">×</button>
+ <button id="lbp" type="button" aria-label="Previous photo">←</button>
+ <button id="lbn" type="button" aria-label="Next photo">→</button>
+ <p id="lbc"></p>
+</div>
+<audio id="bgm" loop preload="auto"></audio>
+<button id="snd" type="button" aria-pressed="false" aria-label="Sound off">♪</button>
+<div id="prog" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="kolam" viewBox="-50 -50 100 100">
+   <g fill="none" stroke="#b8893a" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M0-34L34 0 0 34-34 0Z"/>
+    <circle cx="-12" r="12"/><circle cx="12" r="12"/><circle cy="-12" r="12"/><circle cy="12" r="12"/>
+    <circle cy="-41" r="6"/><circle cy="41" r="6"/><circle cx="-41" r="6"/><circle cx="41" r="6"/>
+   </g>
+   <g fill="#b8893a"><circle r="2.4"/><circle cx="-22" cy="-22" r="2.4"/><circle cx="22" cy="-22" r="2.4"/><circle cx="-22" cy="22" r="2.4"/><circle cx="22" cy="22" r="2.4"/></g>
+  </symbol>
+  <symbol id="lotus" viewBox="-70 -80 140 100">
+   <path d="M-52 6C-20 18 20 18 52 6" stroke="#5e8a3a" stroke-width="7" fill="none" stroke-linecap="round"/>
+   <g stroke="#a3465f" stroke-width="1.3">
+    <path d="M0 0C-40-6-66-26-66-40C-40-40-14-24 0 0Z" fill="#f6c3d2"/><path d="M0 0C40-6 66-26 66-40C40-40 14-24 0 0Z" fill="#f6c3d2"/>
+    <path d="M0 0C-34-14-44-44-38-62C-16-52-4-26 0 0Z" fill="#ef9ab4"/><path d="M0 0C34-14 44-44 38-62C16-52 4-26 0 0Z" fill="#ef9ab4"/>
+    <path d="M0 0C-16-20-16-54 0-76C16-54 16-20 0 0Z" fill="#e27397"/>
+   </g>
+  </symbol>
+  <pattern id="kal" width="70" height="46" patternUnits="userSpaceOnUse">
+   <rect width="70" height="46" fill="#6a1a1f"/>
+   <g fill="none" stroke="#e3b95a" stroke-width="1.6"><path d="M23 39C15 39 13 30 19 25C15 23 17 19 23 19H47C53 19 55 23 51 25C57 30 55 39 47 39Z"/><path d="M27 19C25 13 29 9 35 7C41 9 45 13 43 19"/><circle cx="35" cy="9" r="3"/><path d="M22 29H48M0 43H70M0 3H70"/></g>
+   <g fill="#e3b95a"><circle cx="5" cy="23" r="2"/><circle cx="65" cy="23" r="2"/></g>
+  </pattern>
+ </defs>
+</svg>
+
+<header class="band hero" id="top">
+ <div class="fx" data-fx="petal" data-n="18"></div>
+ <div class="htext">
+  <p class="gan">॥ श्री गणेशाय नमः ॥</p>
+  <p class="hk">Life presents</p>
+  <h1>Sourav <i>&amp;</i> Sumi</h1>
+  <p class="dnames">सौरव &amp; सुमी · तीन साल, एक कहानी</p>
+  <p class="hverse" lang="sa">द्यौरहं पृथिवी त्वम्</p>
+  <p class="hmean">“I am the sky, you are the earth.” · Atharva Veda 14.2.71</p>
+  <a class="cta" href="#begin">Roll the opening credits ↓</a>
+  <p class="hint">Wherever something glows, touch it. Tap anywhere for petals.</p>
+ </div>
+ <div class="hpic"><img id="hero" src="art/hero.jpg" width="2400" height="1350" alt="Two decorated elephants on either side of an ivory palace gateway hung with marigolds, with banana trees and lotuses"></div>
+</header>
+
+<section class="band scene credits" id="begin">
+ <div class="sbg" aria-hidden="true"><img src="art/hero.jpg" width="2400" height="1350" alt="" loading="lazy" style="object-position:50% 60%"></div>
+ <div class="garland" aria-hidden="true"></div>
+ <div class="wrap">
+  <p class="deva">आरंभ से पहले</p>
+  <h2>Before We Begin…</h2>
+  <div class="sbody">
+   <p>Some stories are written by destiny. Some are written by circumstances. And some are written by two people who probably had no idea what they were signing up for.</p>
+   <p>This is one such story.</p>
+  </div>
+  <dl class="roll">
+   <div><dt>Starring</dt><dd>Sourav and Sumi</dd></div>
+   <div><dt>Genre</dt><dd>Romance, comedy, drama, occasional thriller</dd></div>
+   <div><dt>Duration</dt><dd>Three years and counting</dd></div>
+   <div><dt>Production</dt><dd>Life</dd></div>
+   <div><dt>Direction</dt><dd>Destiny</dd></div>
+   <div><dt>Script</dt><dd>Still being rewritten</dd></div>
+  </dl>
+  <p class="intv">And, of course, no interval in sight!</p>
+  <button class="touch" type="button" id="roll">Roll the film</button>
+  <svg class="kc l" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="kc r" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="lot" aria-hidden="true"><use href="#lotus" width="100%" height="100%"/></svg>
+  <img class="eleph l" src="art/elephant-sm.png" width="420" height="420" alt="" loading="lazy"><img class="eleph r" src="art/elephant-sm.png" width="420" height="420" alt="" loading="lazy">
+ </div>
+</section>
+
+<nav class="band navb" aria-label="Scenes">
+ <div class="wrap">
+  <p class="kick">Six scenes, three years</p>
+  <ul class="chips">
+   <li><a href="#scene1"><span>दृश्य १</span>Once upon a time</a></li>
+   <li><a href="#scene2"><span>दृश्य २</span>The crash course</a></li>
+   <li><a href="#scene3"><span>दृश्य ३</span>The philosophy of love</a></li>
+   <li><a href="#scene4"><span>दृश्य ४</span>The plot twist</a></li>
+   <li><a href="#scene5"><span>दृश्य ५</span>A little wisdom</a></li>
+   <li><a href="#letter"><span>अंतिम दृश्य</span>To be continued</a></li>
+  </ul>
+ </div>
+</nav>
+
+<section class="band scene" id="scene1">
+ <div class="sbg" aria-hidden="true"><img src="art/mandap.jpg" width="1400" height="1750" alt="" loading="lazy" style="object-position:50% 55%"></div>
+ <div class="garland" aria-hidden="true"></div>
+ <div class="wrap">
+  <button class="clap rv up" type="button" aria-label="Clap the board for scene 1"><span class="arm"></span><span class="stick"></span><span class="slate"><b>SCENE 01</b><span><i>Take <em>1</em></i><i>Sourav &amp; Sumi</i></span><span><i>Dir. Destiny</i><i>Prod. Life</i></span></span></button>
+  <p class="said" aria-live="polite"></p>
+  <p class="deva">दृश्य १</p>
+  <p class="snum">Scene 01</p>
+  <h2>Once Upon a Time…</h2>
+  <div class="sbody">
+   <p>Once upon a time, two people decided to get married.</p>
+   <p>Like every good love story, there were dreams, expectations, promises and a belief that everything would somehow fall into place.</p>
+   <p>They had their own versions of happily ever after.</p>
+   <p>But life isn’t particularly interested in following anyone’s screenplay.</p>
+   <p class="punch">And so, the real story began.</p>
+  </div>
+  <svg class="kc l" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="kc r" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="lot" aria-hidden="true"><use href="#lotus" width="100%" height="100%"/></svg>
+ </div>
+</section>
+
+<section class="band ch c1" id="destiny">
+ <svg class="thread" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path id="th" pathLength="1" d="M-20 140C180 60 260 380 470 330S760 90 880 330S960 820 1030 900" fill="none" stroke="#c8243a" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg>
+ <div class="wrap cgrid">
+  <figure class="frame fa">
+   <img src="art/frame-leaf.jpg" width="1200" height="1600" alt="" loading="lazy">
+   <div class="vtext">
+    <svg class="orn"><use href="#kolam" width="100%" height="100%"/></svg>
+    <p class="sk" lang="sa">समञ्जन्तु विश्वे देवाः समापो हृदयानि नौ ।<br>सं मातरिश्वा सं धाता समु देष्ट्री दधातु नौ ॥</p>
+    <p class="mean">May all the gods join our hearts as one; may the waters, the wind, and the Creator who ordains all things bind us together.</p>
+    <p class="src">Rig Veda 10.85.47</p>
+   </div>
+  </figure>
+  <div class="story">
+   <p class="deva">नियति</p>
+   <p class="kick">Destiny</p>
+   <h2>Some meetings are written long before they happen</h2>
+   <p class="lead">They did not go looking for each other. Life simply kept placing them in the same rooms, the same conversations, the same moments.</p>
+   <p>Sourav and Sumi will tell you it was chance. Those of us who watched it unfold know better. There was a quiet thread running between them from the very start, and every year since has only pulled it tighter.</p>
+   <div class="photos" data-set="destiny">
+    <figure class="ph"><div class="awin"><img src="photos/p22.jpg" width="720" height="1280" alt="Sourav and Sumi sitting by a lake, seen from behind" loading="lazy" style="object-position:50% 60%"></div><figcaption><b>On finding each other</b><span>“We didn’t know what the future looked like when we started. We just knew there was something worth exploring in each other. And perhaps that was enough to begin.”</span></figcaption></figure>
+    <figure class="ph"><div class="awin"><img src="photos/p09.jpg" width="1050" height="1400" alt="Sourav and Sumi looking down through a heart-shaped opening in the sand" loading="lazy" style="object-position:50% 50%"></div><figcaption><b>On love</b><span>“We once thought love was about finding someone who made our world beautiful. Now we know it is also about learning how to make a beautiful world together.”</span></figcaption></figure>
+   </div>
+   <button class="touch" type="button" data-act="thread">Touch the red thread</button>
+   <p class="said" aria-live="polite"></p>
+  </div>
+ </div>
+</section>
+
+<section class="band knot" id="knot">
+ <div class="wrap kgrid">
+  <figure class="karch"><img src="art/hands.jpg" width="1400" height="1400" alt="A hand with henna and red bangles held in another hand, above a red dupatta and an ivory shawl tied in a wedding knot" loading="lazy"></figure>
+  <div>
+   <p class="deva">पाणिग्रहण · गठबंधन</p>
+   <p class="kick">The knot</p>
+   <h2>Two lives, tied in one knot</h2>
+   <p>It began with the simplest moment: one hand reaching for the other, her dupatta tied to his shawl, and a promise to walk the rest of the road side by side.</p>
+   <svg class="tie" viewBox="0 0 420 96" aria-hidden="true">
+    <path class="rib r1" pathLength="1" d="M6 40C80 10 130 76 196 50"/>
+    <path class="rib r2b" pathLength="1" d="M414 56C340 86 290 20 224 46"/>
+    <path class="rib r2" pathLength="1" d="M414 56C340 86 290 20 224 46"/>
+    <path class="kn" pathLength="1" d="M190 50C196 22 232 22 226 46S192 76 200 52S236 30 230 50"/>
+   </svg>
+   <button class="touch" type="button" data-act="knot">Tie the knot</button>
+   <p class="said" aria-live="polite"></p>
+   <div class="verse">
+    <b lang="sa">गृभ्णामि ते सौभगत्वाय हस्तं मया पत्या जरदष्टिर्यथासः ।</b>
+    <i>gṛbhṇāmi te saubhagatvāya hastaṃ mayā patyā jaradaṣṭir yathāsaḥ</i>
+    <span>“I take your hand for good fortune, so that you may grow old together with me.”</span><br>
+    <small>Rig Veda 10.85.36</small>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band inv" id="invite">
+ <div class="fx" data-fx="petal" data-n="10"></div>
+ <div class="wrap igrid">
+  <div>
+   <p class="deva">शुभ निमंत्रण</p>
+   <p class="kick">The invitation</p>
+   <h2>Laid out on a banana leaf, the old way</h2>
+   <p>Jasmine for purity, lotus for the heart that blooms out of muddy water, kumkum and turmeric for blessing, sugarcane for a sweet life ahead.</p>
+   <p>When the news finally went out, everything on this leaf was a wish for the two of them.</p>
+  </div>
+  <figure class="leafcard">
+   <img src="art/leaf-invite.jpg" width="1200" height="1800" alt="A banana leaf on red earth, with jasmine strings, a brass bowl of lotuses, bowls of kumkum and turmeric, and sugarcane" loading="lazy">
+   <div class="ltext">
+    <p class="ls">WITH THE BLESSINGS OF EVERYONE WHO LOVES THEM</p>
+    <div class="ldv"></div>
+    <p class="ln">SOURAV</p>
+    <p class="la">and</p>
+    <p class="ln">SUMI</p>
+    <div class="ldv"></div>
+    <p class="ls">BEGAN A NEW LIFE TOGETHER</p>
+    <p class="lnum">३</p>
+    <p class="ls">YEARS, AND NOW FOREVER</p>
+    <div class="ldv"></div>
+    <p class="ls">HOME</p>
+    <p class="lh">wherever they are together</p>
+   </div>
+  </figure>
+ </div>
+</section>
+
+<section class="band prep" id="ready">
+ <div class="wrap center">
+  <p class="deva">तैयारी</p>
+  <p class="kick">Getting ready</p>
+  <h2>Every corner made ready</h2>
+  <figure class="table">
+   <img src="art/table.jpg" width="2000" height="1545" alt="Brass plates of marigolds, jasmine strings, folded block-print fabrics and rose petals around a green scalloped board" loading="lazy">
+   <div class="ttext">
+    <p class="tt0">सौरव · सुमी</p>
+    <p class="tt1">GETTING READY</p>
+    <p class="tt2">MARIGOLDS STRUNG BY HAND, JASMINE COUNTED BUD BY BUD, AND A HOUSE THAT FILLED WITH EVERYONE WHO LOVES THEM</p>
+   </div>
+  </figure>
+  <p class="ptext">Marigolds were strung by hand, jasmine counted bud by bud, turmeric ground in brass bowls, and slowly the house filled with everyone who loves them.</p>
+ </div>
+</section>
+
+<section class="band cer" id="celebrations">
+ <div class="wrap center">
+  <svg class="orn"><use href="#kolam" width="100%" height="100%"/></svg>
+  <p class="deva">उत्सव</p>
+  <h2>The days we celebrated</h2>
+  <p>Henna and old songs, turmeric and laughter, music under lanterns, and seven rounds of the sacred fire. Touch a card to turn it over.</p>
+  <div class="cards">
+   <button class="card" type="button" aria-pressed="false"><span class="inner">
+    <span class="face front"><span class="pic"><img src="art/mehendi.jpg" width="1400" height="1867" alt="A mehendi setting with cushions, brass trays of henna cones, marigolds and a carved window" loading="lazy"></span><span class="cap"><b>Mehendi</b><span class="dv">मेहंदी</span><span class="flipme">touch to turn</span></span></span>
+    <span class="face back"><b>Mehendi</b><span class="dv">मेहंदी</span><span class="bph dup"><img src="photos/p14.jpg" width="933" height="1400" alt="Sumi in a pink saree holding out its pallu to Sourav under a big leafy tree" loading="lazy" style="object-position:50% 62%"></span><span class="tx">Henna cones, old songs, and hands full of patterns that took hours to dry and days to fade.</span><span class="flipme">touch to turn back</span></span>
+   </span></button>
+   <button class="card" type="button" aria-pressed="false"><span class="inner">
+    <span class="face front"><span class="pic"><img src="art/haldi.jpg" width="1400" height="1867" alt="A haldi courtyard with marigold strings, yellow drapes, brass pots and a brass bowl of floating flowers" loading="lazy"></span><span class="cap"><b>Haldi</b><span class="dv">हल्दी</span><span class="flipme">touch to turn</span></span></span>
+    <span class="face back"><b>Haldi</b><span class="dv">हल्दी</span><span class="bph" data-t="On imperfections"><img src="photos/p25.jpg" width="1280" height="721" alt="Sumi in yellow putting haldi on Sourav's face as he laughs" loading="lazy" style="object-position:45% 40%"></span><span class="tx"><i>On imperfections</i>“We are a work in progress, occasionally under maintenance, sometimes full of technical glitches, but always worth the effort.”</span><span class="flipme">touch to turn back</span></span>
+   </span></button>
+   <button class="card" type="button" aria-pressed="false"><span class="inner">
+    <span class="face front"><span class="pic"><img src="art/sangeet.jpg" width="1400" height="1867" alt="A palace terrace at dusk with lanterns, drapes, cushions and a dholak drum" loading="lazy"></span><span class="cap"><b>Sangeet</b><span class="dv">संगीत</span><span class="flipme">touch to turn</span></span></span>
+    <span class="face back"><b>Sangeet</b><span class="dv">संगीत</span><span class="bph dup"><img src="photos/p15.jpg" width="1050" height="1400" alt="Sourav in a suit and Sumi in a silk saree, smiling outside a glowing glass hall at night" loading="lazy" style="object-position:50% 42%"></span><span class="tx">Lanterns, the dholak, and every relative who swore they would not dance, dancing.</span><span class="flipme">touch to turn back</span></span>
+   </span></button>
+   <button class="card" type="button" aria-pressed="false"><span class="inner">
+    <span class="face front"><span class="pic"><img src="art/mandap.jpg" width="1400" height="1750" alt="A wedding mandap with pink drapes, gold pillars, a sacred fire and two peacocks" loading="lazy"></span><span class="cap"><b>Vivah</b><span class="dv">विवाह</span><span class="flipme">touch to turn</span></span></span>
+    <span class="face back"><b>Vivah</b><span class="dv">विवाह</span><span class="bph" data-t="On time"><img src="photos/p19.jpg" width="1400" height="932" alt="Sourav, in a red turban and garlands, performing a wedding ritual for Sumi in her red bridal saree" loading="lazy" style="object-position:55% 35%"></span><span class="tx"><i>On time</i>“We used to count special occasions. Now, we have learnt that the most beautiful moments rarely announce themselves. They simply happen.”</span><span class="flipme">touch to turn back</span></span>
+   </span></button>
+  </div>
+ </div>
+</section>
+
+<section class="band baraat" id="baraat">
+ <div class="garland" aria-hidden="true"></div>
+ <div class="fx" data-fx="petal" data-n="16"></div>
+ <div class="wrap center">
+  <p class="deva">बारात</p>
+  <h2>Here came the baraat</h2>
+  <p>Drums, marigolds and everyone they love walked with them into the next chapter. Keep scrolling and the procession moves; beat the dhol and it dances.</p>
+ </div>
+ <div class="proc" id="proc"><div class="pstrip"><img src="art/procession.jpg" width="2400" height="1350" alt="A folk painting of a wedding procession: a decorated elephant, the groom on a white horse under an umbrella, drummers, dancers and shehnai players" loading="lazy"></div></div>
+ <div class="dholbar">
+  <button class="touch" type="button" id="dhol">Beat the dhol</button>
+  <p class="said" aria-live="polite"></p>
+ </div>
+ <svg class="frieze" aria-hidden="true"><rect width="100%" height="100%" fill="url(#kal)"/></svg>
+</section>
+
+<section class="band vach" id="steps">
+ <div class="wrap center">
+  <p class="deva">सप्तपदी</p>
+  <h2>Seven steps, seven wishes</h2>
+  <p>They took seven steps around the fire, and each step carried a blessing. Touch each one to take it with them. The wishes are ours, from the friends who walked beside them.</p>
+  <p class="stepc" id="stepc" aria-live="polite">Steps taken: 0 of 7</p>
+ </div>
+ <div class="steps">
+  <span class="spine" aria-hidden="true"><i id="spine"></i></span>
+  <ol style="list-style:none;padding:0;margin:0">
+   <li><button class="med" type="button" aria-pressed="false" aria-label="Take the first step">१</button><div><strong>इष एकपदी भव</strong><em>the first step, for nourishment</em><span>May your kitchen never run out of chai, or of reasons to share it.</span></div></li>
+   <li><button class="med" type="button" aria-pressed="false" aria-label="Take the second step">२</button><div><strong>ऊर्जे द्विपदी भव</strong><em>the second step, for strength</em><span>May you be each other’s strength on the heavy days.</span></div></li>
+   <li><button class="med" type="button" aria-pressed="false" aria-label="Take the third step">३</button><div><strong>रायस्पोषाय त्रिपदी भव</strong><em>the third step, for prosperity</em><span>May your home grow richer every year, in every way that matters.</span></div></li>
+   <li><button class="med" type="button" aria-pressed="false" aria-label="Take the fourth step">४</button><div><strong>मायोभवाय चतुष्पदी भव</strong><em>the fourth step, for joy</em><span>May laughter always be the loudest sound in your house.</span></div></li>
+   <li><button class="med" type="button" aria-pressed="false" aria-label="Take the fifth step">५</button><div><strong>प्रजाभ्यः पञ्चपदी भव</strong><em>the fifth step, for family</em><span>May the family you were born into and the one you build always surround you.</span></div></li>
+   <li><button class="med" type="button" aria-pressed="false" aria-label="Take the sixth step">६</button><div><strong>ऋतुभ्यः षट्पदी भव</strong><em>the sixth step, for the seasons</em><span>May every season find you together, from this one to a hundred more.</span></div></li>
+   <li><button class="med" type="button" aria-pressed="false" aria-label="Take the seventh step">७</button><div><strong>सखा सप्तपदी भव</strong><em>the seventh step, for friendship</em><span>And above all, may you always remain best friends.</span></div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band day" id="day">
+ <div class="wrap dgrid">
+  <figure class="pcard">
+   <img src="art/pavilion.jpg" width="1200" height="1800" alt="A Rajasthani-style painting of a white horse in red and gold beside a blue pavilion with a glowing doorway, under a gold sun, with a parrot perched on a red umbrella" loading="lazy">
+   <div class="ptitle" aria-hidden="true"><p class="pt0">शुभ विवाह</p><p class="pt1">SOURAV · SUMI</p><p class="pt2">and so it began</p></div>
+   <button class="hot" id="parrot" type="button" style="left:calc(12px + (100% - 24px) * .855);top:calc(12px + (100% - 24px) * .305)" aria-label="Touch the parrot to hear its message"></button>
+   <p class="bub" id="bub" aria-live="polite"></p>
+  </figure>
+  <div>
+   <p class="deva">वह दिन</p>
+   <p class="kick">The day itself</p>
+   <h2>The horse was ready, the doorway was lit</h2>
+   <p>The day arrived the way good days do: a little late, a little loud, and exactly right. The groom’s horse stood dressed in red and gold, the doorway glowed, and somewhere above it all a parrot kept repeating the news to anyone who would listen.</p>
+   <p class="kick">Touch the parrot. It has something to say.</p>
+   <figure class="polar tr"><img src="photos/p01.jpg" width="1400" height="932" alt="Sourav in a gold crown and garlands and Sumi in her red bridal saree, standing under a flower canopy with family beside them" loading="lazy"><figcaption><b>On forever</b><span>“We don’t know what forever looks like. But if it is made of little adventures, silly arguments, shared dreams and growing old with the same favourite person, it sounds like a pretty good plan.”</span></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band dawn" id="dawn">
+ <div class="wrap center">
+  <p class="deva">नई सुबह</p>
+  <p class="kick">The first morning</p>
+  <h2>And then, a road of their own</h2>
+  <p>The wedding was over. The lamps were still glowing, her dupatta was still tied to his shawl, and the road ahead finally belonged to the two of them.</p>
+  <button class="touch" type="button" id="sunbtn">Press and hold to raise the sun</button>
+  <p class="said" aria-live="polite"></p>
+ </div>
+ <div class="dpic" id="dpic"><img src="art/dawn.jpg" width="2400" height="1350" alt="A bride in a red saree and a groom in an ivory sherwani walking hand in hand down a temple path lined with diyas and marigolds, towards the sunrise" loading="lazy"></div>
+</section>
+
+<section class="band thought t1" id="thought1">
+ <div class="wrap center">
+  <p class="kick">A thought</p>
+  <p class="big">“We didn’t find a perfect world in each other. We found someone with whom we could make our imperfect world beautiful.”</p>
+ </div>
+</section>
+
+<section class="band scene" id="scene2">
+ <div class="sbg" aria-hidden="true"><img src="art/procession.jpg" width="2400" height="1350" alt="" loading="lazy" style="object-position:50% 50%"></div>
+ <div class="garland" aria-hidden="true"></div>
+ <div class="wrap">
+  <button class="clap rv up" type="button" aria-label="Clap the board for scene 2"><span class="arm"></span><span class="stick"></span><span class="slate"><b>SCENE 02</b><span><i>Take <em>1</em></i><i>Sourav &amp; Sumi</i></span><span><i>Dir. Destiny</i><i>Prod. Life</i></span></span></button>
+  <p class="said" aria-live="polite"></p>
+  <p class="deva">दृश्य २</p>
+  <p class="snum">Scene 02</p>
+  <h2>The Three-Year Crash Course</h2>
+  <div class="sbody">
+   <p>They say marriage is a beautiful journey.</p>
+   <p>What they don’t tell you is that the journey comes without a map, the vehicle has no reverse gear, and the co-passenger occasionally refuses to cooperate!</p>
+   <p class="punch">Three years.</p>
+   <p>Enough time to discover each other’s favourite things, least favourite habits, hidden talents and previously undocumented personality disorders.</p>
+   <p>They have negotiated, disagreed, laughed, argued, adjusted and probably questioned some of their life decisions.</p>
+   <p>But somewhere between the chaos and the calm, something beautiful happened.</p>
+   <p>Two individuals slowly learned the language of togetherness.</p>
+   <p class="punch">Not perfectly. Not effortlessly. But honestly.</p>
+   <p>And perhaps that’s what makes their story worth telling.</p>
+  </div>
+  <svg class="kc l" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="kc r" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="lot" aria-hidden="true"><use href="#lotus" width="100%" height="100%"/></svg>
+ </div>
+</section>
+
+<section class="band ch c2 flip" id="situation">
+ <div class="wrap cgrid">
+  <figure class="frame fb">
+   <img src="art/frame-toran.jpg" width="1200" height="1800" alt="" loading="lazy">
+   <div class="vtext">
+    <svg class="orn"><use href="#kolam" width="100%" height="100%"/></svg>
+    <p class="sk" lang="sa">सं गच्छध्वं सं वदध्वं<br>सं वो मनांसि जानताम् ।</p>
+    <p class="tl8">saṃ gacchadhvaṃ saṃ vadadhvaṃ saṃ vo manāṃsi jānatām</p>
+    <p class="mean">Walk together, speak together, and let your minds come to know each other as one.</p>
+    <p class="src">Rig Veda 10.191.2</p>
+   </div>
+  </figure>
+  <div class="story">
+   <p class="deva">परिस्थिति</p>
+   <p class="kick">The situation</p>
+   <h2>Life rarely waits for a convenient time</h2>
+   <p class="lead">Married life began in the middle of everything else: responsibilities, expectations, and plans each of them had made long before.</p>
+   <p>Nothing about their circumstances made it easy. They had to make room for each other carefully and honestly, learning to walk at the same pace and to speak plainly, even when the situation around them asked them to stay quiet.</p>
+   <div class="photos" data-set="situation">
+    <figure class="ph"><div class="awin"><img src="photos/p13.jpg" width="1050" height="1400" alt="Sourav and Sumi sitting on the stone steps of an old temple" loading="lazy"></div><figcaption><b>On being different</b><span>“We are two different people, with two different ways of looking at the world. Somehow, we have made those differences part of our favourite story.”</span></figcaption></figure>
+    <figure class="ph"><div class="awin"><img src="photos/p16.jpg" width="1050" height="1400" alt="Sourav and Sumi on a busy street at night with a historic monument behind them" loading="lazy"></div><figcaption><b>On the unexpected</b><span>“We planned a few things, life planned a few others, and somewhere in between, we found our own way of making things beautiful.”</span></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band ch c3" id="love">
+ <div class="fx" data-fx="rise" data-n="16"></div>
+ <div class="wrap cgrid">
+  <figure class="frame fa">
+   <img src="art/frame-leaf.jpg" width="1200" height="1600" alt="" loading="lazy">
+   <div class="vtext">
+    <svg class="orn"><use href="#kolam" width="100%" height="100%"/></svg>
+    <p class="sk" lang="sa">अक्ष्यौ नौ मधुसंकाशे अनीकं नौ समञ्जनम् ।<br>अन्तः कृणुष्व मां हृदि मन इन्नौ सहासति ॥</p>
+    <p class="mean">May our eyes meet with the sweetness of honey, our faces shine as one. Keep me within your heart, so our minds may truly be together.</p>
+    <p class="src">Atharva Veda 7.36.1</p>
+   </div>
+  </figure>
+  <div class="story">
+   <p class="deva">प्रेम</p>
+   <p class="kick">Love</p>
+   <h2>Quiet, steady, and entirely theirs</h2>
+   <p class="lead">Not the loud kind from the films. The kind that remembers how the other takes their tea, that waits up, that says “I’m here” without being asked.</p>
+   <p>Sourav and Sumi’s love was built in small, everyday ways: in patience, in laughter at the wrong moments, in the way they look for each other first in any crowded room.</p>
+   <div class="photos" data-set="love">
+    <figure class="ph"><div class="awin"><img src="photos/p06.jpg" width="1050" height="1400" alt="A smiling selfie of Sourav and Sumi in a forest" loading="lazy"></div><figcaption><b>On laughter</b><span>“We have laughed at things nobody else would understand, created jokes nobody else would find funny, and somehow made our own little language out of nonsense.”</span></figcaption></figure>
+    <figure class="ph"><div class="awin"><img src="photos/p05.jpg" width="1400" height="1050" alt="Sourav and Sumi sitting back to back on a hillside under a bright cloudy sky" loading="lazy" style="object-position:70% 50%"></div><figcaption><b>On togetherness</b><span>“We don’t have to become one person to build one life. We just have to keep making room for two individuals to grow together.”</span></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band scene" id="scene3">
+ <div class="sbg" aria-hidden="true"><img src="art/mehendi.jpg" width="1400" height="1867" alt="" loading="lazy" style="object-position:50% 60%"></div>
+ <div class="garland" aria-hidden="true"></div>
+ <div class="wrap">
+  <button class="clap rv up" type="button" aria-label="Clap the board for scene 3"><span class="arm"></span><span class="stick"></span><span class="slate"><b>SCENE 03</b><span><i>Take <em>1</em></i><i>Sourav &amp; Sumi</i></span><span><i>Dir. Destiny</i><i>Prod. Life</i></span></span></button>
+  <p class="said" aria-live="polite"></p>
+  <p class="deva">दृश्य ३</p>
+  <p class="snum">Scene 03</p>
+  <h2>The Philosophy of Love</h2>
+  <div class="sbody">
+   <p>Here’s something worth remembering.</p>
+   <p class="punch">Love doesn’t come from thin air. It evolves.</p>
+   <p>It evolves from attraction into affection, from affection into understanding, and from understanding into something much deeper.</p>
+   <p>It is easy to love someone when everything is beautiful.</p>
+   <p>The real poetry begins when life stops behaving like poetry.</p>
+   <p>When conversations become difficult, when expectations meet reality, when two different worlds learn to make room for each other.</p>
+   <p>And somewhere along the way, love stops being just a feeling.</p>
+   <p class="punch">It becomes a choice.</p>
+   <p>A habit. A friendship. A home.</p>
+  </div>
+  <svg class="kc l" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="kc r" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="lot" aria-hidden="true"><use href="#lotus" width="100%" height="100%"/></svg>
+ </div>
+</section>
+
+<section class="band cloth" id="painted">
+ <div class="wrap center">
+  <p class="deva">कलमकारी</p>
+  <p class="kick">Their love, painted the old way</p>
+  <h2>Under the kadamba tree</h2>
+  <p>If their story had been told a few hundred years ago, it would have been painted on cloth like this: two people sitting close under a flowering tree, with peacocks and lotus ponds all around them.</p>
+ </div>
+ <div class="scroll" id="cloth">
+  <span class="rod l" aria-hidden="true"></span>
+  <div class="sheet"><img src="art/kalamkari.jpg" width="2400" height="1350" alt="A Kalamkari painting of a young couple sitting under a flowering tree, surrounded by peacocks, birds and lotus ponds" loading="lazy"></div>
+  <span class="rod r" aria-hidden="true"></span>
+ </div>
+ <div class="wrap center">
+  <figure class="polar tl"><img src="photos/p20.jpg" width="677" height="1400" alt="A watercolour portrait of Sourav in a kurta and Sumi in a pink dupatta, standing barefoot in a painted room" loading="lazy"><figcaption><b>On photographs</b><span>“We take photographs to remember places, but years later, we will probably look at them and remember how it felt to be there together.”</span></figcaption></figure>
+ </div>
+</section>
+
+<section class="band ch c4 flip" id="struggle">
+ <div class="bow" aria-hidden="true"></div>
+ <div class="fx" data-fx="rain" data-n="70"></div>
+ <div class="wrap cgrid">
+  <figure class="frame fb">
+   <img src="art/frame-toran.jpg" width="1200" height="1800" alt="" loading="lazy">
+   <div class="vtext">
+    <svg class="orn"><use href="#kolam" width="100%" height="100%"/></svg>
+    <p class="sk" lang="sa">अश्मन्वती रीयते सं रभध्वम्<br>उत्तिष्ठत प्र तरता सखायः ।</p>
+    <p class="mean">The stony river rushes on. Hold on to each other, rise, and cross over, friends. Let us leave behind what was unkind, and cross to what is good and strong.</p>
+    <p class="src">Rig Veda 10.53.8</p>
+   </div>
+  </figure>
+  <div class="story">
+   <p class="deva">संघर्ष</p>
+   <p class="kick">The struggle</p>
+   <h2>Some rivers can only be crossed holding hands</h2>
+   <p class="lead">There were hurdles: questions without easy answers, distance, doubt, and the weight of what others thought.</p>
+   <p>Some days the current was strong enough to pull anyone apart. They held on to each other and kept stepping forward, one stone at a time, never letting go of the hand beside them.</p>
+   <div class="photos" data-set="struggle">
+    <figure class="ph"><div class="awin"><img src="photos/p03.jpg" width="1400" height="1050" alt="Sourav and Sumi in life jackets on a river raft, throwing their helmets in the air" loading="lazy" style="object-position:60% 60%"></div><figcaption><b>On little adventures</b><span>“We may not have conquered the world yet, but we have successfully conquered several unfamiliar roads, questionable food choices and some rather interesting travel decisions.”</span></figcaption></figure>
+    <figure class="ph"><div class="awin"><img src="photos/p11.jpg" width="1050" height="1400" alt="Sourav and Sumi hugging on a rocky hilltop under grey clouds" loading="lazy" style="object-position:50% 40%"></div><figcaption><b>On choosing</b><span>“We cannot promise that every day will be easy. But we can keep making the same little decision — to understand, to forgive and to begin again.”</span></figcaption></figure>
+   </div>
+   <button class="touch" type="button" data-act="rain">Touch to calm the rain</button>
+   <p class="said" aria-live="polite"></p>
+  </div>
+ </div>
+</section>
+
+<section class="band ch c5" id="truth">
+ <div class="fx" data-fx="spark" data-n="26"></div>
+ <div class="wrap cgrid">
+  <figure class="frame fa">
+   <img src="art/frame-leaf.jpg" width="1200" height="1600" alt="" loading="lazy">
+   <div class="vtext">
+    <svg class="orn"><use href="#kolam" width="100%" height="100%"/></svg>
+    <p class="sk" lang="sa">ऋतं च सत्यं चाभीद्धात्<br>तपसोऽध्यजायत ।</p>
+    <p class="tl8">ṛtaṃ ca satyaṃ cābhīddhāt tapaso’dhyajāyata</p>
+    <p class="mean">Order and truth were born from the fire of fervour, fully kindled.</p>
+    <p class="src">Rig Veda 10.190.1</p>
+   </div>
+  </figure>
+  <div class="story">
+   <p class="deva">सत्य</p>
+   <p class="kick">Truth</p>
+   <h2>What is true does not need to shout</h2>
+   <p class="lead">Through all of it, one thing never changed: they were honest with each other.</p>
+   <p>When the noise around them was loudest, that truth was the ground they stood on. The fire they walked through did not burn it away. It is what made it clear, to them and to everyone around them, that this was real.</p>
+   <div class="photos" data-set="truth">
+    <figure class="ph"><div class="awin"><img src="photos/p12.jpg" width="853" height="1280" alt="Sumi looking up at Sourav as they stand together on a beach" loading="lazy"></div><figcaption><b>On silence</b><span>“We have reached a point where not every silence needs an explanation and not every feeling needs a sentence. Sometimes, simply being there is enough.”</span></figcaption></figure>
+    <figure class="ph"><div class="awin"><img src="photos/p08.jpg" width="1400" height="1048" alt="Sourav and Sumi holding hands in a tea garden in the hills" loading="lazy" style="object-position:46% 60%"></div><figcaption><b>On travelling</b><span>“We don’t always need to know where the road leads. Sometimes, getting lost together gives us the best stories to tell.”</span></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band ch c6 flip" id="belief">
+ <div class="wrap cgrid">
+  <figure class="frame fb">
+   <img src="art/frame-toran.jpg" width="1200" height="1800" alt="" loading="lazy">
+   <div class="vtext">
+    <svg class="orn"><use href="#kolam" width="100%" height="100%"/></svg>
+    <p class="sk" lang="sa">समानी व आकूतिः समाना हृदयानि वः ।<br>समानमस्तु वो मनो यथा वः सुसहासति ॥</p>
+    <p class="mean">One be your resolve, one your hearts, one your minds, so that you may live together in harmony.</p>
+    <p class="src">Rig Veda 10.191.4</p>
+   </div>
+  </figure>
+  <div class="story">
+   <p class="deva">विश्वास</p>
+   <p class="kick">Belief</p>
+   <h2>They believed in each other before anyone else did</h2>
+   <p class="lead">Belief is choosing someone again on the days when it is hard.</p>
+   <p>Sumi believed in Sourav. Sourav believed in Sumi. They made the same resolve with one heart, and slowly, the people around them began to believe too.</p>
+   <div class="photos" data-set="belief">
+    <figure class="ph"><div class="awin"><img src="photos/p07.jpg" width="1050" height="1400" alt="Sumi hugging Sourav on a grassy hilltop under a cloudy sky" loading="lazy" style="object-position:50% 60%"></div><figcaption><b>On friendship</b><span>“We found love somewhere along the way, but the real treasure has been finding a friend with whom we can be completely ourselves.”</span></figcaption></figure>
+    <figure class="ph"><div class="awin"><img src="photos/p02.jpg" width="788" height="1400" alt="Sourav and Sumi sitting together on snow beside a large rock" loading="lazy"></div><figcaption><b>On uncertainty</b><span>“We don’t know every chapter that awaits us. But we have stopped worrying about knowing everything. Some stories are better when they unfold.”</span></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band ch c7" id="faith">
+ <div class="fx" data-fx="spark" data-n="18"></div>
+ <div class="wrap cgrid">
+  <figure class="frame fa">
+   <img src="art/frame-leaf.jpg" width="1200" height="1600" alt="" loading="lazy">
+   <div class="vtext">
+    <svg class="orn"><use href="#kolam" width="100%" height="100%"/></svg>
+    <p class="sk" lang="sa">श्रद्धयाग्निः समिध्यते श्रद्धया हूयते हविः ।<br>श्रद्धां भगस्य मूर्धनि वचसा वेदयामसि ॥</p>
+    <p class="mean">By faith the sacred fire is kindled; by faith the offering is made. We praise faith, the crown of all good fortune.</p>
+    <p class="src">Rig Veda 10.151.1</p>
+   </div>
+  </figure>
+  <div class="story">
+   <p class="deva">श्रद्धा</p>
+   <p class="kick">Faith</p>
+   <h2>Faith kept the lamp lit</h2>
+   <p class="lead">In the long nights, they prayed, they waited, and they trusted that what was meant for them would find its way.</p>
+   <p>Their faith was patient, and it was never in vain. Light the lamps they kept burning.</p>
+   <div class="lamps">
+    <button class="diya" type="button" aria-label="Light the first lamp"><img src="art/diya-cut.png" width="500" height="500" alt="" loading="lazy"><i class="flame"></i></button>
+    <button class="diya" type="button" aria-label="Light the second lamp"><img src="art/diya-cut.png" width="500" height="500" alt="" loading="lazy"><i class="flame"></i></button>
+    <button class="diya" type="button" aria-label="Light the third lamp"><img src="art/diya-cut.png" width="500" height="500" alt="" loading="lazy"><i class="flame"></i></button>
+   </div>
+   <p class="said" id="lampsaid" aria-live="polite"></p>
+   <div class="photos" data-set="faith">
+    <figure class="ph"><div class="awin"><img src="photos/p04.jpg" width="1050" height="1400" alt="Sourav and Sumi standing on steps with the Adiyogi statue behind them" loading="lazy" style="object-position:50% 70%"></div><figcaption><b>On patience</b><span>“We have discovered that some things cannot be hurried — not understanding, not healing, not growing, and certainly not the beautiful business of building a life together.”</span></figcaption></figure>
+    <figure class="ph"><div class="awin"><img src="photos/p24.jpg" width="788" height="1400" alt="Sourav and Sumi sitting together with the Adiyogi statue in the background" loading="lazy" style="object-position:50% 60%"></div><figcaption><b>On life’s surprises</b><span>“We have learnt that life rarely follows a straight line. Thankfully, some of its most beautiful turns are the ones we never planned.”</span></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band scene" id="scene4">
+ <div class="sbg" aria-hidden="true"><img src="art/sangeet.jpg" width="1400" height="1867" alt="" loading="lazy" style="object-position:50% 45%"></div>
+ <div class="garland" aria-hidden="true"></div>
+ <div class="wrap">
+  <button class="clap rv up" type="button" aria-label="Clap the board for scene 4"><span class="arm"></span><span class="stick"></span><span class="slate"><b>SCENE 04</b><span><i>Take <em>1</em></i><i>Sourav &amp; Sumi</i></span><span><i>Dir. Destiny</i><i>Prod. Life</i></span></span></button>
+  <p class="said" aria-live="polite"></p>
+  <p class="deva">दृश्य ४</p>
+  <p class="snum">Scene 04</p>
+  <h2>The Plot Twist Nobody Can Script</h2>
+  <div class="sbody">
+   <p>Life has its own sense of timing.</p>
+   <p>Sometimes it makes you wait. Sometimes it tests your patience. Sometimes it keeps an entire chapter hidden until the right moment arrives.</p>
+   <p>And then, suddenly, things begin to fall into place.</p>
+   <p>Three years later, Sourav and Sumi find themselves standing at a moment that deserves to be celebrated.</p>
+   <p>Not because the journey was perfect.</p>
+   <p>But because every little experience, every difficult day and every passing season has brought them here.</p>
+   <p>As they say in cinema…</p>
+   <p class="punch marquee">Picture abhi baaki hai, mere dost!</p>
+  </div>
+  <svg class="kc l" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="kc r" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="lot" aria-hidden="true"><use href="#lotus" width="100%" height="100%"/></svg>
+ </div>
+</section>
+
+<section class="band ch c8 flip" id="redemption">
+ <div class="sun" id="sun" aria-hidden="true"></div>
+ <div class="wrap cgrid">
+  <figure class="frame fb">
+   <img src="art/frame-toran.jpg" width="1200" height="1800" alt="" loading="lazy">
+   <div class="vtext">
+    <svg class="orn"><use href="#kolam" width="100%" height="100%"/></svg>
+    <p class="sk" lang="sa">असतो मा सद्गमय ।<br>तमसो मा ज्योतिर्गमय ।<br>मृत्योर्मा अमृतं गमय ॥</p>
+    <p class="mean">Lead us from the unreal to the real, from darkness to light, from death to what never dies.</p>
+    <p class="src">Bṛhadāraṇyaka Upaniṣad 1.3.28</p>
+   </div>
+  </figure>
+  <div class="story">
+   <p class="deva">उद्धार</p>
+   <p class="kick">Redemption</p>
+   <h2>And then, it all fell into place</h2>
+   <p class="lead">Every hurdle became a lesson. Every tear became a story they now tell with a smile.</p>
+   <p>Three years in, the waiting was behind them and the lamps they kept burning were answered. A moment worth celebrating arrived, and Sourav and Sumi stood at the start of a brand-new chapter, together.</p>
+   <div class="photos" data-set="redemption">
+    <figure class="ph"><div class="awin"><img src="photos/p17.jpg" width="1050" height="1400" alt="Sourav and Sumi standing under a carved stone archway at night" loading="lazy" style="object-position:50% 70%"></div><figcaption><b>On growing</b><span>“We are not the same two people who began this journey. Time has changed us, experiences have shaped us, and somewhere along the way, we have grown into a better version of WE.”</span></figcaption></figure>
+    <figure class="ph"><div class="awin"><img src="photos/p14.jpg" width="933" height="1400" alt="Sumi in a pink saree holding out its pallu to Sourav in a leafy garden" loading="lazy"></div><figcaption><b>On ordinary days</b><span>“We don’t need every day to be extraordinary. Some of our favourite memories are made of absolutely nothing — just a little time, a familiar face and a lot of laughter.”</span></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band thought t2" id="thought2">
+ <div class="wrap center">
+  <p class="kick">A thought</p>
+  <p class="big">“Three years ago, we were beginning a relationship. Today, we are living a collection of stories.”</p>
+ </div>
+</section>
+
+<section class="band galb" id="moments">
+ <div class="wrap">
+  <div class="ghead">
+   <div><p class="kick">The album</p><h2>Moments we keep</h2></div>
+   <div class="nav"><button id="prev" aria-label="Previous photo">←</button><button id="next" aria-label="Next photo">→</button></div>
+  </div>
+  <div class="onus">
+   <p class="kick">On us</p>
+   <p>“We started as two individuals with separate stories. Three years later, we have a shared history, countless inside jokes, a thousand photographs and so many unwritten pages. We aren’t trying to write a perfect story. We are simply enjoying the privilege of writing our own.”</p>
+  </div>
+  <div class="gal" id="gal" tabindex="0" aria-label="Photo album, use the arrow keys to move">
+   <figure class="ph"><div class="awin"><img src="photos/p18.jpg" width="1050" height="1400" alt="Sumi in a bright saree and Sourav sitting together on the floor at home" loading="lazy"></div><figcaption><b>On home</b><span>“We have discovered that home is not necessarily where we return after travelling. Sometimes, it is the person with whom we would happily travel forever.”</span></figcaption></figure>
+   <figure class="ph"><div class="awin"><img src="photos/p10.jpg" width="1050" height="1400" alt="Sumi holding a bouquet beside Sourav and a new red car" loading="lazy"></div><figcaption><b>On dreams</b><span>“We have a thousand places to see, a hundred dreams to chase and an entire lifetime of possibilities waiting outside our comfort zone.”</span></figcaption></figure>
+   <figure class="ph"><div class="awin"><img src="photos/p15.jpg" width="1050" height="1400" alt="Sourav in a suit and Sumi in a silk saree outside a lit-up building at night" loading="lazy"></div><figcaption><b>On the future</b><span>“We have so many versions of tomorrow to look forward to. New places, new experiences, new responsibilities and countless reasons to rediscover what brought us here.”</span></figcaption></figure>
+   <figure class="ph"><div class="awin"><img src="photos/p21.jpg" width="1280" height="960" alt="Sourav and Sumi in a dimly lit restaurant with hanging lamps" loading="lazy" style="object-position:58% 50%"></div><figcaption><b>On disagreements</b><span>“We may not always agree on the destination, the directions or even what to order for dinner. But somehow, the conversation always becomes another memory.”</span></figcaption></figure>
+   <figure class="ph"><div class="awin"><img src="photos/p23.jpg" width="1280" height="720" alt="Sourav and Sumi in a yellow tube at the top of a water slide" loading="lazy" style="object-position:40% 50%"></div><figcaption><b>On growing older</b><span>“One day, these adventures will become stories we tell over cups of tea, with slightly exaggerated details and probably very different versions of who was responsible for what!”</span></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band scene" id="scene5">
+ <div class="sbg" aria-hidden="true"><img src="art/dawn.jpg" width="2400" height="1350" alt="" loading="lazy" style="object-position:50% 55%"></div>
+ <div class="garland" aria-hidden="true"></div>
+ <div class="wrap">
+  <button class="clap rv up" type="button" aria-label="Clap the board for scene 5"><span class="arm"></span><span class="stick"></span><span class="slate"><b>SCENE 05</b><span><i>Take <em>1</em></i><i>Sourav &amp; Sumi</i></span><span><i>Dir. Destiny</i><i>Prod. Life</i></span></span></button>
+  <p class="said" aria-live="polite"></p>
+  <p class="deva">दृश्य ५</p>
+  <p class="snum">Scene 05</p>
+  <h2>A Little Wisdom Before the Credits Roll</h2>
+  <div class="sbody">
+   <p>The Sanskrit tradition gives us a beautiful expression:</p>
+   <p class="sq" lang="sa">सखा सप्तपदी भव।</p>
+   <p class="sqm">Become my friend through these seven steps.</p>
+   <p>Perhaps this is one of the simplest and most beautiful ideas behind marriage.</p>
+   <p>Because romance may bring two people together, but friendship gives them a reason to keep walking together.</p>
+   <p>And as the old saying goes:</p>
+   <p class="sq" lang="hi">धीरे-धीरे रे मना, धीरे सब कुछ होय।</p>
+   <p class="sqm">Everything unfolds in its own time.</p>
+   <p>Some things cannot be rushed. Some happiness needs its own season.</p>
+  </div>
+  <svg class="kc l" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="kc r" aria-hidden="true"><use href="#kolam" width="100%" height="100%"/></svg><svg class="lot" aria-hidden="true"><use href="#lotus" width="100%" height="100%"/></svg>
+ </div>
+</section>
+
+<section class="band post" id="letter">
+ <div class="wrap">
+  <p class="deva">अंतिम दृश्य</p>
+  <p class="kick">Final Scene</p>
+  <h2>To Be Continued…</h2>
+  <div class="desk">
+   <div class="lw">
+    <div class="env rv left" aria-hidden="true"></div>
+    <article class="letter rv up txt" style="--d:.4s">
+     <div class="stp perf s1 rv stamp" style="--d:1.1s" aria-hidden="true"><img src="art/mandap.jpg" width="1400" height="1750" alt="" loading="lazy"></div>
+     <div class="stp perf s2 rv stamp" style="--d:1.3s" aria-hidden="true"><img src="art/hero.jpg" width="2400" height="1350" alt="" loading="lazy"></div>
+     <svg class="pmark rv zoom" style="--d:1.5s" viewBox="0 0 170 90" aria-hidden="true"><g fill="none" stroke="#2e3a6a" stroke-width="2" opacity=".7"><circle cx="45" cy="45" r="38"/><circle cx="45" cy="45" r="28"/><path d="M90 30q10-8 20 0t20 0t20 0M90 45q10-8 20 0t20 0t20 0M90 60q10-8 20 0t20 0t20 0"/></g><g fill="#2e3a6a" opacity=".75" font-family="Mukta, sans-serif" text-anchor="middle"><text x="45" y="42" font-size="12">शुभ विवाह</text><text x="45" y="58" font-size="9.5">SADA SAATH</text></g></svg>
+     <div class="lbody folded" id="lbody">
+      <p>Dear Sourav and Sumi,</p>
+      <p>Three years ago, you started a story.</p>
+      <p>Since then, you’ve added characters, dialogues, unexpected twists, a little drama and enough comedy to keep an audience entertained.</p>
+      <p>You’ve learned that nobody is perfect, no relationship is without its complications, and no amount of relationship advice can prepare someone for the simple question:</p>
+      <p class="lq">“What should we eat today?”</p>
+      <p>But that’s the beauty of it.</p>
+      <p>May you never lose the friendship behind your love, the laughter behind your disagreements and the curiosity to discover new things about each other.</p>
+      <p>May life keep surprising you, destiny keep smiling at you and God keep blessing the road ahead.</p>
+      <p>And remember…</p>
+      <p><b>The first three years were not the whole story. They were just the opening chapters.</b></p>
+      <p class="toast"><i>To Sourav and Sumi —</i><br><b>The plot thickens. The characters evolve. The story continues.</b></p>
+     </div>
+     <button class="seal" id="seal" type="button" aria-controls="lbody" aria-expanded="false" aria-label="Break the seal and read the whole letter">स</button>
+     <div class="sticker rv zoom" style="--d:1.7s">To be continued…</div>
+     <div class="coin rv spin" style="--d:1.9s" aria-hidden="true">३</div>
+    </article>
+   </div>
+   <figure class="bcard rv right" style="--d:.7s"><img src="art/sangeet.jpg" width="1400" height="1867" alt="" loading="lazy"><figcaption>A little piece of our hearts</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band thought t3" id="thought3">
+ <div class="wrap center">
+  <p class="kick">A thought</p>
+  <p class="big">“The beautiful thing about us is that we are still becoming. There is so much more of WE left to discover.”</p>
+ </div>
+</section>
+
+<footer class="band foot" id="sky">
+ <div class="fpic"><img src="art/night.jpg" width="2400" height="1350" alt="" loading="lazy"></div>
+ <div class="fx" data-fx="lantern" data-n="12"></div>
+ <div class="wrap">
+  <p class="deva">शुभ आशीर्वाद</p>
+  <h2>Here’s to the life ahead</h2>
+  <div class="verse">
+   <b lang="sa">इहैव स्तं मा वि यौष्टं विश्वमायुर्व्यश्नुतम् ।<br>क्रीळन्तौ पुत्रैर्नप्तृभिर्मोदमानौ स्वे गृहे ॥</b>
+   <i>ihaiva stam mā vi yauṣṭaṃ viśvam āyur vy aśnutam, krīḷantau putrair naptṛbhir modamānau sve gṛhe</i>
+   <span>“Stay here together, never be parted. Live out the full span of your years, playing with children and grandchildren, rejoicing in your own home.”</span><br>
+   <small>Rig Veda 10.85.42</small>
+  </div>
+  <figure class="polar tl"><img src="photos/p26.jpg" width="959" height="1280" alt="Sourav and Sumi releasing a glowing sky lantern together at night" loading="lazy"><figcaption><b>On memories</b><span>“We are collecting things that money cannot buy — moments, laughter, stories, experiences and little pieces of life that will stay with us long after the journey ends.”</span></figcaption></figure>
+  <button class="touch" type="button" id="lantbtn">Release a sky lantern with a wish</button>
+  <p class="said" aria-live="polite"></p>
+  <div class="endcard" id="endcard">
+   <p class="theend">THE END?</p>
+   <button class="touch" type="button" id="endbtn">Is this the end?</button>
+   <p class="nope">Absolutely not. <svg viewBox="0 0 32 29" aria-hidden="true"><path d="M16 29C6 20 0 15 0 8.5A8.3 8.3 0 0 1 16 4.6 8.3 8.3 0 0 1 32 8.5C32 15 26 20 16 29Z" fill="#e8466b"/></svg></p>
+  </div>
+  <p class="sign">With love, always, from your friend</p>
+ </div>
+</footer>
+
+<script>
+{
+ const gal = document.getElementById("gal");
+
+ const H = document.documentElement;
+ const still = !H.classList.contains("js");
+ const R = (a, b) => a + Math.random() * (b - a);
+ const $ = id => document.getElementById(id);
+ const COLS = ["#f39200", "#ffb21a", "#e8466b", "#c8243a", "#fff6e0", "#f6b8c8"];
+
+ /* falling petals, rain, sparks, sky lanterns */
+ if (!still) document.querySelectorAll("[data-fx]").forEach(el => {
+  const kind = el.dataset.fx, n = +el.dataset.n;
+  el.innerHTML = Array.from({length: n}, () => {
+   const st = `--l:${R(-5, 100).toFixed(1)}%;--dl:${(-R(0, 14)).toFixed(2)}s;--h:${el.parentElement.offsetHeight + 80}px;`;
+   if (kind === "rain") return `<i class="dr" style="${st}--t:${R(.6, 1.2).toFixed(2)}s"></i>`;
+   if (kind === "spark") return `<i class="sp" style="${st}--t:${R(5, 9).toFixed(2)}s;--s:${R(3, 6).toFixed(1)}px"></i>`;
+   if (kind === "lantern") return `<i class="lt" style="${st}--t:${R(14, 24).toFixed(2)}s;--s:${R(12, 22).toFixed(1)}px"></i>`;
+   return `<i class="pt${kind === "rise" ? " up" : ""}" style="${st}--t:${R(9, 16).toFixed(2)}s;--s:${R(9, 17).toFixed(1)}px;--c:${COLS[Math.floor(R(0, COLS.length))]}"></i>`;
+  }).join("");
+ });
+
+ /* ---------- sound: a temple bell, a dhol, a parrot, all made in the browser ---------- */
+ let ac = null, muted = false;
+ const audio = () => {
+  if (muted) return null;
+  try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === "suspended") ac.resume(); return ac; } catch (e) { return null; }
+ };
+ const tone = (a, f, t, v, len, type = "sine", f2) => {
+  const o = a.createOscillator(), g = a.createGain();
+  o.type = type; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + len * .6);
+  g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(v, t + .008); g.gain.exponentialRampToValueAtTime(.0001, t + len);
+  o.connect(g).connect(a.destination); o.start(t); o.stop(t + len + .05);
+ };
+ const bell = (f = 660, v = .2) => { const a = audio(); if (!a) return; const t = a.currentTime; [[1, 1, 3], [2.76, .45, 2], [5.4, .22, 1.2], [8.9, .1, .7]].forEach(([m, k, len]) => tone(a, f * m, t, v * k, len)); };
+ const dhol = () => { const a = audio(); if (!a) return; const t = a.currentTime; tone(a, 150, t, .55, .45, "sine", 48); tone(a, 210, t + .17, .3, .25, "triangle", 90); tone(a, 140, t + .3, .45, .4, "sine", 50); };
+ const chirp = () => { const a = audio(); if (!a) return; const t = a.currentTime; [0, .12, .24].forEach((d, i) => tone(a, 2200 + i * 300, t + d, .07, .1, "sine", 3400)); };
+ /* background music: fades in when the doors open */
+ const bgm = $("bgm"), snd = $("snd");
+ let fadeT;
+ const fadeTo = (target, ms) => {
+  clearInterval(fadeT);
+  const from = bgm.volume, t0 = performance.now();
+  fadeT = setInterval(() => { const k = Math.min(1, (performance.now() - t0) / ms); bgm.volume = from + (target - from) * k; if (k === 1) { clearInterval(fadeT); if (target === 0) bgm.pause(); } }, 50);
+ };
+ const music = () => { if (muted) return; bgm.volume = Math.min(bgm.volume, .05); const p = bgm.play(); if (p) p.then(() => fadeTo(.6, 4000)).catch(() => {}); };
+ bgm.addEventListener("error", () => { snd.title = "Sound effects"; });
+ snd.addEventListener("click", () => {
+  muted = !muted; snd.setAttribute("aria-pressed", muted); snd.setAttribute("aria-label", muted ? "Sound on" : "Sound off");
+  if (muted) fadeTo(0, 600); else music();
+ });
+ document.addEventListener("visibilitychange", () => { if (!H.classList.contains("opened") || muted) return; if (document.hidden) bgm.pause(); else music(); });
+
+ /* ---------- petal bursts ---------- */
+ const layer = $("burst");
+ const burst = (x, y, n = 14, spread = 140, cols = COLS) => {
+  if (still) return;
+  const frag = document.createDocumentFragment();
+  for (let i = 0; i < n; i++) {
+   const a = R(0, Math.PI * 2), d = R(spread * .35, spread), p = document.createElement("i");
+   p.className = "bp";
+   p.style.cssText = `left:${x}px;top:${y}px;--s:${R(9, 16).toFixed(0)}px;--c:${cols[i % cols.length]};--x:${(Math.cos(a) * d).toFixed(0)}px;--y:${(Math.sin(a) * d + R(20, 90)).toFixed(0)}px;--r:${R(-400, 400).toFixed(0)}deg;--t:${R(.9, 1.5).toFixed(2)}s`;
+   frag.appendChild(p);
+  }
+  layer.appendChild(frag);
+  setTimeout(() => { for (let i = 0; i < n && layer.firstChild; i++) layer.firstChild.remove(); }, 1600);
+ };
+ const burstAt = (el, n, spread, cols) => { const r = el.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, n, spread, cols); };
+ document.addEventListener("click", e => { if (!e.target.closest("a,button,#gate,.gal,#sky,#lb,.ph,.polar")) burst(e.clientX, e.clientY, 9, 90); });
+
+ /* ---------- tap any photo to see it full size ---------- */
+ const lb = $("lb"), lbimg = $("lbimg"), lbcap = $("lbcap"), lbc = $("lbc");
+ const shots = [...document.querySelectorAll(".ph, .polar, .bph:not(.dup)")].filter(f => f.querySelector("img"));
+ const capOf = f => f.classList.contains("bph") ? f.closest(".back").querySelector(".tx").textContent.replace(f.dataset.t, f.dataset.t + ": ") : [...(f.querySelector("figcaption")?.children || [])].map(c => c.textContent).join(": ");
+ let at = 0, back = null;
+ const showShot = i => {
+  at = (i + shots.length) % shots.length;
+  const f = shots[at], im = f.querySelector("img");
+  lbimg.src = im.currentSrc || im.src; lbimg.alt = im.alt;
+  lbcap.textContent = capOf(f);
+  lbc.textContent = `${at + 1} of ${shots.length}`;
+  lb.classList.remove("show"); void lb.offsetWidth; lb.classList.add("show");
+ };
+ const openShot = i => { back = document.activeElement; lb.hidden = false; H.classList.add("gated"); showShot(i); $("lbx").focus({preventScroll: true}); };
+ const closeShot = () => { lb.hidden = true; H.classList.remove("gated"); if (back) back.focus({preventScroll: true}); };
+ shots.forEach((f, i) => {
+  if (f.classList.contains("bph")) return; /* card photos: the card turns over on touch; they are still in the viewer's sequence */
+  f.tabIndex = 0; f.setAttribute("role", "button"); f.setAttribute("aria-label", "View larger: " + (f.querySelector("figcaption b")?.textContent || "photo"));
+  f.addEventListener("click", () => openShot(i));
+  f.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openShot(i); } });
+ });
+ $("lbx").addEventListener("click", closeShot);
+ $("lbp").addEventListener("click", () => showShot(at - 1));
+ $("lbn").addEventListener("click", () => showShot(at + 1));
+ lb.addEventListener("click", e => { if (e.target === lb) closeShot(); });
+ addEventListener("keydown", e => { if (lb.hidden) return; if (e.key === "Escape") closeShot(); if (e.key === "ArrowLeft") showShot(at - 1); if (e.key === "ArrowRight") showShot(at + 1); });
+ let tx = null;
+ lb.addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, {passive: true});
+ lb.addEventListener("touchend", e => { if (tx === null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) showShot(at + (dx < 0 ? 1 : -1)); tx = null; });
+
+ /* ---------- the doors ---------- */
+ const gate = $("gate");
+ gate.hidden = false; H.classList.add("gated");
+ const ringBell = () => { bell(784, .22); gate.classList.remove("ring"); void gate.offsetWidth; gate.classList.add("ring"); burstAt($("ring"), 12, 110, ["#ffd58a", "#f39200", "#fff6e0"]); };
+ const openGate = () => {
+  if (H.classList.contains("opened")) return;
+  bell(523, .2); setTimeout(() => bell(659, .14), 260);
+  music();
+  scrollTo(0, 0);
+  H.classList.add("opened"); gate.classList.add("open");
+  for (let k = 0; k < 4; k++) setTimeout(() => burst(innerWidth / 2 + R(-160, 160), innerHeight * R(.3, .6), 18, 260), k * 180);
+  setTimeout(() => { gate.hidden = true; H.classList.remove("gated"); onScroll(); }, still ? 0 : 2100);
+ };
+ $("ring").addEventListener("click", e => { e.stopPropagation(); ringBell(); });
+ $("enter").addEventListener("click", e => { e.stopPropagation(); openGate(); });
+ gate.addEventListener("click", e => { if (!e.target.closest(".gtext")) openGate(); });
+ addEventListener("keydown", e => { if (!gate.hidden && e.key === "Escape") openGate(); });
+ $("enter").focus({preventScroll: true});
+
+ /* ---------- touch moments ---------- */
+ const say = (btn, msg) => { const o = btn.nextElementSibling; if (o && o.classList.contains("said")) { o.textContent = msg; o.classList.add("show"); } };
+ const once = (btn, fn) => btn.addEventListener("click", () => { if (btn.classList.contains("done")) return; btn.classList.add("done"); btn.setAttribute("aria-disabled", "true"); fn(btn); });
+ const act = name => document.querySelector(`[data-act="${name}"]`);
+
+ once(act("thread"), b => { $("destiny").classList.add("tied"); bell(880, .12); burstAt(b, 14, 120, ["#c8243a", "#e8466b", "#fff6e0"]); say(b, "Tied. It has only pulled tighter since."); });
+ once(act("rain"), b => { $("struggle").classList.add("calm"); bell(587, .12); say(b, "The rain passed. It always does, when you hold on."); });
+ once(act("knot"), b => { $("knot").classList.add("tied"); setTimeout(() => { bell(698, .16); burstAt(document.querySelector(".tie"), 22, 170); }, 1500); say(b, "Tied with everyone watching, and never coming undone."); });
+
+ let lit = 0;
+ document.querySelectorAll(".diya").forEach((d, i) => d.addEventListener("click", () => {
+  if (d.classList.contains("lit")) return;
+  d.classList.add("lit"); d.setAttribute("aria-label", "Lamp lit"); lit++;
+  bell([523, 659, 784][i], .12); burstAt(d, 8, 70, ["#ffd36b", "#ff9d2e", "#fff6e0"]);
+  const s = $("lampsaid");
+  s.textContent = lit < 3 ? `${lit} of 3 lamps lit.` : "All three are burning. Not one prayer was wasted."; s.classList.add("show");
+  if (lit === 3) $("faith").classList.add("glow");
+ }));
+
+ document.querySelectorAll(".card").forEach(c => c.addEventListener("click", () => {
+  const on = c.getAttribute("aria-pressed") !== "true";
+  c.setAttribute("aria-pressed", on);
+  if (on) { burstAt(c, 10, 120); bell(988, .06); }
+ }));
+
+ const proc = $("proc"), dholBtn = $("dhol");
+ let beats = 0;
+ const BEATS = ["Dhol! The baraat is dancing.", "Louder! The groom’s friends have started bhangra.", "The whole street is dancing now.", "Someone’s uncle has taken over the dance floor.", "Even the horse is moving to the beat."];
+ dholBtn.addEventListener("click", () => {
+  dhol(); proc.classList.remove("beat"); void proc.offsetWidth; proc.classList.add("beat");
+  burstAt(dholBtn, 16, 160); say(dholBtn, BEATS[beats++ % BEATS.length]);
+ });
+
+ let steps = 0;
+ document.querySelectorAll(".med").forEach((m, i) => m.addEventListener("click", () => {
+  if (m.classList.contains("lit")) return;
+  m.classList.add("lit"); m.setAttribute("aria-pressed", "true"); steps++;
+  bell(392 * Math.pow(2, [0, 2, 4, 5, 7, 9, 11][i] / 12), .14); burstAt(m, 12, 110, ["#ff8a1a", "#ffd36b", "#c8243a"]);
+  $("stepc").textContent = steps < 7 ? `Steps taken: ${steps} of 7` : "All seven steps, taken together. शुभमस्तु!";
+  if (steps === 7) setTimeout(() => { bell(523, .18); for (let k = 0; k < 5; k++) setTimeout(() => burst(R(innerWidth * .2, innerWidth * .8), R(innerHeight * .2, innerHeight * .6), 20, 220), k * 160); }, 400);
+ }));
+
+ const parrot = $("parrot"), bub = $("bub");
+ const SAYS = ["Sourav weds Sumi! Sourav weds Sumi!", "Married! Married!", "And so the story begins!", "Mithai for everyone!", "Shubh vivah!"];
+ let said = 0, bt;
+ parrot.addEventListener("click", () => {
+  parrot.classList.add("used"); chirp();
+  bub.textContent = SAYS[said++ % SAYS.length]; bub.classList.add("show");
+  clearTimeout(bt); bt = setTimeout(() => bub.classList.remove("show"), 2800);
+ });
+
+ const seal = $("seal"), lbody = $("lbody");
+ seal.addEventListener("click", () => {
+  seal.classList.add("broke"); seal.setAttribute("aria-expanded", "true");
+  lbody.style.maxHeight = lbody.scrollHeight + 40 + "px"; lbody.classList.remove("folded");
+  burstAt(seal, 16, 140, ["#c8243a", "#ffd58a", "#fff6e0"]); bell(659, .12);
+  setTimeout(() => { seal.hidden = true; lbody.style.maxHeight = "none"; }, still ? 0 : 1900);
+ });
+
+ /* hold to raise the sun */
+ const dpic = $("dpic"), sunBtn = $("sunbtn");
+ let sunV = still ? 1 : 0, holding = false, last = 0, sunDone = false;
+ dpic.style.setProperty("--sun", sunV);
+ const sunStep = t => {
+  if (!holding || sunDone) return;
+  sunV = Math.min(1, sunV + (t - (last || t)) / 2200); last = t;
+  dpic.style.setProperty("--sun", sunV.toFixed(3));
+  if (sunV >= 1) { sunDone = true; holding = false; sunBtn.classList.add("done"); bell(784, .16); burstAt(dpic, 30, 260, ["#ffd36b", "#ff9d2e", "#fff6e0", "#f6b8c8"]); say(sunBtn, "Good morning, Mr and Mrs. The rest of the road is yours."); return; }
+  requestAnimationFrame(sunStep);
+ };
+ const hold = e => { if (sunDone) return; if (e) e.preventDefault(); holding = true; last = 0; requestAnimationFrame(sunStep); };
+ const letgo = () => { holding = false; };
+ sunBtn.addEventListener("pointerdown", hold);
+ ["pointerup", "pointerleave", "pointercancel"].forEach(ev => sunBtn.addEventListener(ev, letgo));
+ sunBtn.addEventListener("contextmenu", e => e.preventDefault());
+ sunBtn.addEventListener("click", e => { if (e.detail === 0 && !sunDone) { holding = true; last = 0; requestAnimationFrame(sunStep); } });
+ if (still) { sunDone = true; sunBtn.hidden = true; }
+
+ /* sky lanterns */
+ const sky = $("sky"), lantBtn = $("lantbtn");
+ const WISHES = ["for good health", "for long drives", "for a full house", "for endless chai", "for patience", "for laughter", "for a hundred more years", "for each other"];
+ let wished = 0;
+ const release = x => {
+  bell(1047, .08);
+  const l = document.createElement("i");
+  l.className = "lt2";
+  l.style.cssText = `left:${x}px;--dx:${R(-60, 60).toFixed(0)}px;--h:${sky.offsetHeight + 120}px`;
+  l.innerHTML = `<span>${WISHES[wished++ % WISHES.length]}</span>`;
+  sky.appendChild(l);
+  say(lantBtn, `${wished} ${wished === 1 ? "lantern" : "lanterns"} in the sky. Tap the night to send more.`);
+  setTimeout(() => l.remove(), 11500);
+ };
+ lantBtn.addEventListener("click", () => release(sky.offsetWidth / 2 - 13));
+ sky.addEventListener("click", e => { if (e.target.closest("a,button")) return; const r = sky.getBoundingClientRect(); release(e.clientX - r.left - 13); });
+
+ /* ---------- the film: clapperboards, the countdown and THE END? ---------- */
+ const clapS = () => {
+  const a = audio(); if (!a) return;
+  const t = a.currentTime, b = a.createBuffer(1, Math.floor(a.sampleRate * .14), a.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length) ** 4;
+  const src = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain();
+  f.type = "highpass"; f.frequency.value = 800; g.gain.value = .55; src.buffer = b;
+  src.connect(f).connect(g).connect(a.destination); src.start(t);
+  tone(a, 190, t, .22, .12, "triangle", 90);
+ };
+ const tick = () => { const a = audio(); if (a) tone(a, 1250, a.currentTime, .05, .06, "square"); };
+ const LINES = ["Action!", "Take two. Still perfect.", "Cut! Print it.", "One more, with feeling.", "That’s a wrap on this one.", "Rolling…"];
+ document.querySelectorAll(".clap").forEach(c => {
+  let take = 1;
+  c.addEventListener("click", () => {
+   take++; c.querySelector("em").textContent = take;
+   c.classList.remove("snap"); void c.offsetWidth; c.classList.add("snap");
+   clapS(); burstAt(c, 10, 110, ["#ffd58a", "#fff6e0", "#e3b95a"]);
+   say(c, LINES[(take - 2) % LINES.length]);
+  });
+ });
+ const leader = $("leader"), leadn = $("leadn");
+ $("roll").addEventListener("click", () => {
+  const go = () => $("scene1").scrollIntoView({behavior: still ? "auto" : "smooth"});
+  if (still || !leader) return go();
+  let n = 3; leadn.textContent = n; leader.classList.add("on"); tick();
+  const iv = setInterval(() => {
+   n--;
+   if (n) { leadn.textContent = n; tick(); return; }
+   clearInterval(iv); leader.classList.remove("on"); clapS(); go();
+  }, 800);
+ });
+ const endc = $("endcard"), endb = $("endbtn");
+ const theEnd = quiet => {
+  if (endc.classList.contains("done")) return;
+  endc.classList.add("done"); endb.classList.add("done"); endb.setAttribute("aria-disabled", "true");
+  if (!quiet) { bell(784, .16); setTimeout(() => burstAt(endc.querySelector(".nope"), 26, 190, ["#e8466b", "#ffd58a", "#fff6e0"]), 700); }
+ };
+ endb.addEventListener("click", () => theEnd(false));
+ if (!still) {
+  const endio = new IntersectionObserver(es => { if (es[0].isIntersecting) { endio.disconnect(); setTimeout(() => theEnd(true), 6000); } }, {threshold: .6});
+  endio.observe(endc);
+ }
+
+ /* ---------- entrance animations: a different one for each kind of thing ---------- */
+ const tag = (el, cls, d) => { if (!el) return; el.classList.add("rv", ...cls.split(" ")); if (d) el.style.setProperty("--d", d + "s"); };
+ /* every photo gets its own entrance, cycling through ten styles */
+ const PFX = ["p-develop", "p-swing", "p-flip", "p-drop", "p-curtain", "p-spin", "p-iris", "p-tilt", "p-blur", "p-slide"];
+ document.querySelectorAll(".photos .ph, .gal .ph, .polar").forEach((f, i) => tag(f, PFX[i % PFX.length], f.closest(".photos") ? (i % 2) * .25 : .1));
+ document.querySelectorAll(".ch").forEach(ch => {
+  const flip = ch.classList.contains("flip");
+  tag(ch.querySelector(".frame"), "unfold");
+  tag(ch.querySelector(".frame .orn"), "spin", .9);
+  [...ch.querySelector(".story").children].forEach((c, i) => c.classList.contains("said") || c.classList.contains("photos") || tag(c, (flip ? "left" : "right") + " txt", i * .12));
+ });
+ tag(document.querySelector(".karch"), "iris");
+ document.querySelectorAll(".knot .kgrid > div > :not(.said)").forEach((c, i) => tag(c, "up txt", .3 + i * .1));
+ tag(document.querySelector(".leafcard"), "tilt");
+ document.querySelectorAll(".inv .igrid > div > *").forEach((c, i) => tag(c, "left txt", i * .1));
+ tag(document.querySelector(".table"), "zoom");
+ tag(document.querySelector(".pcard"), "tilt");
+ document.querySelectorAll(".day .dgrid > div > :not(.polar)").forEach((c, i) => tag(c, "right txt", i * .1));
+ document.querySelectorAll(".card .pic").forEach((p, i) => tag(p, "arch", i * .2));
+ document.querySelectorAll(".card .cap").forEach((p, i) => tag(p, "up txt", .5 + i * .2));
+ document.querySelectorAll(".med").forEach(m => tag(m, "stamp", .1));
+ document.querySelectorAll(".steps li > div").forEach((d, i) => tag(d, (i % 2 ? "right" : "left") + " txt", .25));
+ tag($("dpic"), "zoom");
+ document.querySelectorAll(".sbg").forEach(b => tag(b, "kb"));
+ document.querySelectorAll(".big").forEach(b => {
+  if (!still) b.innerHTML = b.textContent.split(" ").map((w, i) => `<span class="w${/^WE\b/.test(w) ? " we" : ""}" style="--i:${i}">${w.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</span>`).join(" ");
+  tag(b, "zoom");
+ });
+ tag(document.querySelector(".onus"), "up txt", .1);
+ document.querySelectorAll(".scene .wrap > :not(.clap):not(.said):not(.sbody), .scene .sbody > *, .roll > div").forEach((el, i) => tag(el, el.classList.contains("marquee") ? "zoom" : "up txt", (i % 5) * .1));
+ document.querySelectorAll(".center > :not(.cards):not(.table):not(.said), .navb .chips li, .galb .ghead, .post .wrap > :not(.desk), .foot .wrap > :not(.said)").forEach((el, i) => el.classList.contains("rv") || tag(el, "up txt", (i % 4) * .08));
+ if (!still) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin: "0px 0px -10% 0px"});
+  document.querySelectorAll(".rv").forEach(el => io.observe(el));
+ } else document.querySelectorAll(".rv").forEach(el => el.classList.add("in"));
+
+ /* ---------- scroll-linked touches ---------- */
+ const prog = $("prog"), th = $("th"), sun = $("sun"), hero = $("hero"), spine = $("spine"), strip = proc.firstElementChild, cloth = $("cloth");
+ const clamp = x => Math.max(0, Math.min(1, x));
+ const seen = el => { const r = el.getBoundingClientRect(); return clamp((innerHeight - r.top) / (innerHeight + r.height)); };
+ let ticking = false;
+ const draw = () => {
+  ticking = false;
+  prog.style.transform = `scaleX(${clamp(H.scrollTop / Math.max(1, H.scrollHeight - H.clientHeight))})`;
+  const pw = proc.offsetWidth, sw = strip.offsetWidth;
+  if (still) { strip.style.setProperty("--px", ((pw - sw) / 2).toFixed(0) + "px"); return; }
+  th.style.setProperty("--o", $("destiny").classList.contains("tied") ? 0 : (1 - clamp(seen(th.parentNode) * 1.6 - 0.15)).toFixed(3));
+  sun.style.transform = `translateY(${((1 - clamp(seen(sun.parentNode) * 1.8 - .2)) * 160).toFixed(1)}px)`;
+  hero.style.setProperty("--z", (1 + Math.min(scrollY, innerHeight) / innerHeight * .08).toFixed(4));
+  const sp = spine.parentNode.getBoundingClientRect();
+  spine.style.setProperty("--s", clamp((innerHeight * .7 - sp.top) / sp.height).toFixed(3));
+  strip.style.setProperty("--px", (-(sw - pw) * clamp(seen(proc) * 1.4 - .2)).toFixed(0) + "px");
+  cloth.style.setProperty("--c", ((1 - clamp(seen(cloth) * 2.4 - .4)) * 50).toFixed(2) + "%");
+ };
+ const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(draw); } };
+ addEventListener("scroll", onScroll, {passive: true});
+ new ResizeObserver(onScroll).observe(document.body);
+ draw();
+
+ /* album controls */
+ const stepAlbum = dir => { const f = gal.querySelector("figure"); gal.scrollBy({left: dir * (f.offsetWidth + 24), behavior: still ? "auto" : "smooth"}); };
+ $("prev").addEventListener("click", () => stepAlbum(-1));
+ $("next").addEventListener("click", () => stepAlbum(1));
+ gal.addEventListener("keydown", e => { if (e.key === "ArrowLeft") { e.preventDefault(); stepAlbum(-1); } if (e.key === "ArrowRight") { e.preventDefault(); stepAlbum(1); } });
+}
+</script>
+</body>
+</html>
